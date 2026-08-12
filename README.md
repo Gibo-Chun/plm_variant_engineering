@@ -1,30 +1,34 @@
+**English** | [中文（简体）](README.zh-CN.md)
+
+---
+
 # PLM Variant Engineering
 
-统一整理用于蛋白质突变文库建模的代码：用 SaProt-650M、DPLM-2-650M、ESMC-600M/6B 提取冻结嵌入，训练回归头，评估 Spearman / Pearson / RMSE / MAE / R²，并进行单点饱和扫描、多点组合、严格筛选、steering 和 combined SAE 可解释性分析。
+A unified codebase for protein mutation library modeling: extract frozen embeddings with SaProt-650M, DPLM-2-650M and ESMC-600M/6B, train regression heads, evaluate with Spearman / Pearson / RMSE / MAE / R², and run single-point saturation scans, multi-point combinations, strict filtering, steering, and combined SAE interpretability analyses.
 
-该仓库是把此前分散在 `SaProt/`、`dplm/`、`esm/` 下的训练与筛选脚本整合后的可上传版本。所有脚本统一从 `scripts/paths.py` 读取路径，不再依赖 `/home/admin1` 下的固定目录。
+This repository consolidates the training and screening scripts previously scattered across `SaProt/`, `dplm/` and `esm/` into an uploadable package. All scripts resolve paths from `scripts/paths.py` and no longer depend on hard-coded machine-specific directories.
 
 ## Layout
 
 ```text
-scripts/                        训练、评估、候选筛选、报告脚本
-scripts/paths.py                所有脚本共享的路径配置
-scripts/analysis/               DPLM-2 嵌入提取与 benchmark 包装
-scripts/tools/                  ESMC 嵌入提取与 benchmark 包装
-src/plm_variant_engineering/    可安装的 Python 包与统一入口
-utils/                          SaProt foldseek 等公共工具
-vendor/byprot/                  DPLM-2/ByProt 运行源码（Apache-2.0）
-vendor/openfold/                DPLM-2 PDB tokenization 所需 openfold 纯 Python 源码
-data/                           数据目录（不提交原始大文件）
-models/                         PLM checkpoint 目录（不提交权重）
-output/                         输出目录（不提交生成文件）
-tools/                          迁移/修复脚本
-tests/                          冒烟测试
+scripts/                        Training, evaluation, candidate screening, report scripts
+scripts/paths.py                Shared path configuration for all scripts
+scripts/analysis/               DPLM-2 embedding extraction and benchmark wrappers
+scripts/tools/                  ESMC embedding extraction and benchmark wrappers
+src/plm_variant_engineering/    Installable Python package with unified entry points
+utils/                          Common utilities (SaProt foldseek, etc.)
+vendor/byprot/                  DPLM-2/ByProt runtime source (Apache-2.0)
+vendor/openfold/                Pure-Python openfold source required for DPLM-2 PDB tokenization
+data/                           Data directory (raw large files are not committed)
+models/                         PLM checkpoint directory (weights are not committed)
+output/                         Output directory (generated files are not committed)
+tools/                          Migration / repair scripts
+tests/                          Smoke tests
 ```
 
 ## One Environment
 
-仓库目标是尽可能只用一个 conda 环境运行三套模型。当前环境文件基于 Python 3.12、PyTorch 2.6、Biohub transformers（含 ESMC 架构）、DPLM-2/ByProt 和 SaProt 的 `transformers.EsmModel` 路径。
+The goal is to run all three model families with a single conda environment. The environment file is based on Python 3.12, PyTorch 2.6, Biohub transformers (including the ESMC architecture), DPLM-2/ByProt, and SaProt via the `transformers.EsmModel` path.
 
 ```bash
 conda env create -f environment.yml
@@ -32,87 +36,81 @@ conda activate plm_variant_engineering
 pip install -e . --no-deps
 ```
 
-如果你已经安装了 `esmc` 等环境，也可以直接用同一个 Python 3.12 环境安装 `requirements.txt`。DPLM-2 的 `byprot` 与 openfold 纯 Python 代码已在 `vendor/` 内，`scripts/paths.py` 会在导入时自动加入 `sys.path`。
+If you already have an environment such as `esmc`, you can also install `requirements.txt` into the same Python 3.12 environment. The DPLM-2 `byprot` and openfold pure-Python code lives under `vendor/`, and `scripts/paths.py` adds them to `sys.path` on import.
 
 ## Paths
 
-复制 `.env.example` 为 `.env` 并填写本机路径：
+Copy `.env.example` to `.env` and fill in machine-specific paths:
 
 ```bash
 cp .env.example .env
 ```
 
-核心变量：
+Key variables:
 
-- `PLM_ROOT`：原始数据目录，预期包含 `test_data/EYFP_TMP`、`test_data/TEM1_metal_v2` 等。
-- `PLM_DATA_ROOT`：本仓库数据目录，默认 `data/`。
-- `PLM_OUTPUT_ROOT`：结果目录，默认 `output/`。
-- `PLM_MODEL_ROOT`：本地模型目录，默认 `models/`。
-- `PLM_FOLDSEEK_BIN`：Foldseek 可执行文件。
-- `PLM_HF_HUB_ROOT`：Hugging Face hub 缓存。
-- `PLM_SAPROT_MODEL_DIR`：SaProt_650M_AF2 checkpoint 目录。
-- `PLM_DPLM_STRUCTURES_DIR`：DPLM-2 使用的 wild-type PDB 文件目录。
-- `PLM_INTEGRATED_DATA_ROOT`：原始湿实验 pH/metal 数据目录。
+- `PLM_ROOT`: raw data root, expected to contain `test_data/EYFP_TMP`, `test_data/TEM1_metal_v2`, etc.
+- `PLM_DATA_ROOT`: this repository's data directory, defaults to `data/`.
+- `PLM_OUTPUT_ROOT`: results directory, defaults to `output/`.
+- `PLM_MODEL_ROOT`: local model directory, defaults to `models/`.
+- `PLM_FOLDSEEK_BIN`: Foldseek executable.
+- `PLM_HF_HUB_ROOT`: Hugging Face hub cache.
+- `PLM_SAPROT_MODEL_DIR`: SaProt_650M_AF2 checkpoint directory.
+- `PLM_DPLM_STRUCTURES_DIR`: wild-type PDB files used by DPLM-2.
+- `PLM_INTEGRATED_DATA_ROOT`: raw wet-lab pH/metal data directory.
 
 ## Quick Start
 
 ```bash
-# 1. 从原始实验表生成统一 long-table
+# 1. Build a unified long-table from the raw experiment tables
 python run.py prepare-data
 
-# 2. 生成模型无关、活动/数值区间均衡的训练-验证-测试清单
+# 2. Build a model-agnostic, activity/range-balanced train-val-test manifest
 python run.py build-manifest
 
-# 3. 分别提取三套模型嵌入（需要 GPU 和本地 checkpoint）
+# 3. Extract embeddings for each model family (requires GPU and local checkpoints)
 python run.py extract-saprot
 python run.py extract-dplm2
 python run.py extract-esmc600
 
-# 4. 训练 RidgeCV 头并输出各训练规模指标
+# 4. Train RidgeCV heads and report metrics at each training size
 python scripts/fit_conditioned_embeddings.py \
   --model SaProt-650M \
   --embeddings output/conditioned_training/saprot_650m_embeddings.npz \
   --output output/conditioned_training/results/saprot_650m.csv
 
-# 5. 验证集实验值 vs 预测值诊断图和指标
+# 5. Validation diagnostics: observed vs predicted plots and metrics
 python run.py diagnostics
 ```
 
 ## Mini TEM1 Temperature Fixture
 
-`data/mini_tem1_temperature/` contains a small, tracked TEM1 temperature
-fixture with only seven genotypes across 20-42°C and all three kinetic targets.
-It includes train/validation/test manifests, real PLM embeddings for the mini
-variants, committed Ridge heads, and a no-GPU evaluator:
+`data/mini_tem1_temperature/` contains a small, tracked TEM1 temperature fixture with only seven genotypes across 20–42 °C and all three kinetic targets. It includes train/validation/test manifests, real PLM embeddings for the mini variants, committed Ridge heads, and a GPU-free evaluator:
 
 ```bash
 python -m pytest tests -q
 python scripts/evaluate_mini_tem1_temperature.py
 ```
 
-The vendored OpenFold code is limited to parsing user-submitted PDB/CIF files
-into DPLM-2 structure tokens. No AlphaFold/ESMFold structure-prediction stack
-or structure-prediction decoder is shipped with this repository.
+The vendored OpenFold code is limited to parsing user-submitted PDB/CIF files into DPLM-2 structure tokens. No AlphaFold/ESMFold structure-prediction stack or structure-prediction decoder is shipped with this repository.
 
-候选筛选与 SAE 分析脚本均保留在 `scripts/` 中，具体入口见 `docs/scripts_index.md`。多数候选脚本读 `output/conditioned_training/candidates/` 与 `output/conditioned_training/top2_16k/`，可直接复用此前的生成结果，也可在准备好 manifest 和嵌入后重新运行。
+Candidate screening and SAE analysis scripts remain under `scripts/`; see `docs/scripts_index.md` for the entry points. Most candidate scripts read `output/conditioned_training/candidates/` and `output/conditioned_training/top2_16k/`, so they can reuse previously generated results or be re-run after preparing a manifest and embeddings.
 
 ## Data And Models
 
-- 原始 TSV/CSV/CIF/FASTA 不提交到 GitHub，按 `data/README.md` 的目录结构放置。
-- 完整训练集得到的 TEM1 温度 Ridge 头和 mini 嵌入会提交到 GitHub；完整基础
-  PLM checkpoint 不提交，按 `models/README.md` 下载后可重新提取嵌入和训练。
-- `output/` 下所有 `.npz`、`.csv.gz`、`.joblib`、HTML 和图片均通过 `.gitignore` 排除。
+- Raw TSV/CSV/CIF/FASTA files are not committed to GitHub; place them according to the directory structure in `data/README.md`.
+- TEM1 temperature Ridge heads trained on the full dataset and the mini embeddings are committed; full base PLM checkpoints are not, and can be re-downloaded per `models/README.md` to re-extract embeddings and retrain.
+- All `.npz`, `.csv.gz`, `.joblib`, HTML and images under `output/` are excluded via `.gitignore`.
 
 ## Reproducibility
 
-训练头使用固定随机种子和统一策略：
+Heads are trained with fixed random seeds and a unified protocol:
 
-- 失活变体目标比例 20%
-- 训练集 1k / 2k / 4k / 8k（部分任务扩展至 16k）
-- 验证集和测试集按活动类别分层，金属任务额外按 Km/Vmax 联合五分位数分层
-- 回归头为 `StandardScaler + RidgeCV`，指标包含 Spearman、Pearson、RMSE、MAE、R²
-- 三个模型的训练集、验证集、测试集来自同一个 manifest，保证公平比较
+- 20 % target fraction of inactive variants
+- Training sizes 1k / 2k / 4k / 8k (extended to 16k for some tasks)
+- Validation and test splits stratified by activity class; metal tasks additionally stratified by joint Km/Vmax quintiles
+- Regression heads are `StandardScaler + RidgeCV`; metrics include Spearman, Pearson, RMSE, MAE and R²
+- All three models share the same train/validation/test split from one manifest for a fair comparison
 
 ## Licenses
 
-本仓库代码基于 SaProt（MIT）、DPLM（Apache-2.0）和 Biohub ESM（MIT）的既有脚本整合。各 vendored 组件的许可证保留在对应 `vendor/` 目录中。
+This repository integrates existing scripts from SaProt (MIT), DPLM (Apache-2.0) and Biohub ESM (MIT). The license of each vendored component is preserved in the corresponding `vendor/` directory.
