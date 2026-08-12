@@ -1,0 +1,20 @@
+{
+  "training_sizes": [1000, 2000, 4000, 8000],
+  "activity_policy": {
+    "eyfp_pH": "inactive if fitness <= 0; sample active/inactive at 80/20",
+    "tem1_metal_v2": "all splits use 80/20 active/inactive and joint Km/Vmax quantile stratification",
+    "other_tasks": "use existing activity labels and fixed model-independent splits"
+  },
+  "models": {
+    "primary": "SaProt-650M",
+    "eyfp_runner_up": "DPLM-2-650M",
+    "tem1_runner_up": "ESMC-600M"
+  },
+  "datasets": {
+    "eyfp_pH": "data/conditioned_plm_benchmarks_v1/EYFP_pH_fitness_long.csv",
+    "eyfp_temperature": "data/conditioned_plm_benchmarks_v1/EYFP_temperature_fitness_long.csv",
+    "tem1_temperature": "data/conditioned_plm_benchmarks_v1/TEM1_temperature_kinetics_long.csv",
+    "tem1_metal": "data/conditioned_plm_benchmarks_v1/TEM1_metal_kinetics_long.csv",
+    "tem1_metal_raw_v2": "data/TEM1_metal_v2/KV_g_filtered_withinactive.csv"
+  }
+}

@@ -1,0 +1,40 @@
+.env
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+
+# Large data and model weights are not committed.
+data/*
+!data/README.md
+!data/mini_tem1_temperature/
+!data/mini_tem1_temperature/*
+!data/mini_tem1_temperature/README.md
+!data/mini_tem1_temperature/*.npz
+models/*
+!models/README.md
+!models/mini_tem1_temperature/
+!models/mini_tem1_temperature/*
+!models/mini_tem1_temperature/README.md
+output/*
+!output/.gitkeep
+
+# Local run artifacts.
+*.npz
+*.npy
+*.csv.gz
+*.joblib
+*.png
+*.html
+results/
+
+# Keep the intentionally committed mini fixture weights.
+!data/mini_tem1_temperature/*.npz
+!models/mini_tem1_temperature/**/*.joblib
+!models/mini_tem1_temperature/*.joblib

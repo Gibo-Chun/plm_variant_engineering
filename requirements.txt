@@ -1,0 +1,30 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+torchvision==0.21.0
+torchaudio==2.6.0
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.7.2
+matplotlib==3.10.8
+seaborn==0.13.2
+biopython==1.84
+biotite==1.2.0
+tqdm
+pyyaml
+joblib
+lmdb
+easydict
+pytorch-lightning==2.6.5
+torchmetrics
+hydra-core==1.3.2
+omegaconf==2.3.0
+rich
+ml-collections
+dm-tree
+peft==0.11.1
+transformers @ git+https://github.com/Biohub/transformers.git@main
+esm @ git+https://github.com/Biohub/esm.git@main
+-e vendor/fair_esm --no-deps
+-e vendor/byprot --no-deps
+-e .

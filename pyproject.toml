@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plm-variant-engineering"
+version = "0.1.0"
+description = "Unified protein mutation library training and screening with SaProt, DPLM-2 and ESMC"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "Apache-2.0"}
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["plm_variant_engineering"]
+

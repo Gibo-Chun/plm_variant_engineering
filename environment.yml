@@ -1,0 +1,9 @@
+name: plm_variant_engineering
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - git
+  - pip:
+      - -r requirements.txt
