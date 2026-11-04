@@ -24,6 +24,7 @@ models/                         PLM checkpoint 目录（不提交权重）
 output/                         输出目录（不提交生成文件）
 tools/                          迁移/修复脚本
 tests/                          冒烟测试
+reviewer_response/              审稿意见回复分析、汇总结果与校验
 ```
 
 ## One Environment
@@ -115,3 +116,7 @@ vendored OpenFold 代码仅用于把用户提交的 PDB/CIF 解析为 DPLM-2 结
 ## Licenses
 
 本仓库代码基于 SaProt（MIT）、DPLM（Apache-2.0）和 Biohub ESM（MIT）的既有脚本整合。各 vendored 组件的许可证保留在对应 `vendor/` 目录中。
+
+## 审稿意见回复分析
+
+`reviewer_response/` 收录答复 TEM-1 温度论文审稿意见时所用的全部分析：非 PLM 基线、替换新颖性与距离分层留出、固定 8k 的位置留出重训实验（含匹配的非 PLM 头）、变体新颖性审计、覆盖度与训练规模分析、以及测试集实测值-预测值对比。汇总表、图 PDF、逐变体预测与校验报告提交在 `reviewer_response/results/` 下；原始 assay 表、manifest 与 embedding 缓存通过 `PLM_*` 环境变量引用。逐条意见对应关系与数据依赖见 `reviewer_response/README.md`。

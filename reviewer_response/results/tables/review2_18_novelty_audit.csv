@@ -1,0 +1,82 @@
+variant,set,constituent,level,in_training_split,exact_single_genotype_in_training,in_modelling_pool,in_assay_table,exact_single_genotype_in_assay,assay_temperatures,assay_samples,exact_single_measured_nVmax_nKm_by_temp,position_training_coverage,position_training_substitutions,n_assay_supersets
+"S122D,L199A,T261L",42C_high_performance,L_199_A,single,False,False,False,False,False,[],[],,1854,7,
+"S122D,L199A,T261L",42C_high_performance,S_122_D,single,True,False,True,True,False,"[25, 30, 35, 40, 42]","['Active', 'Inactive']",,3235,8,
+"S122D,L199A,T261L",42C_high_performance,T_261_L,single,False,False,False,True,False,[35],['Inactive'],,2695,7,
+"S122D,L199A,T261L",42C_high_performance,"S122D,L199A",double,False,,False,False,,[],[],,,,0.0
+"S122D,L199A,T261L",42C_high_performance,"L199A,T261L",double,False,,False,False,,[],[],,,,0.0
+"S122D,L199A,T261L",42C_high_performance,"S122D,T261L",double,False,,False,False,,[],[],,,,0.0
+"S122D,L199A,T261L",42C_high_performance,"S122D,L199A,T261L",full_variant,False,,False,False,,[],[],,,,
+"F58Y,L199S,Q274T",42C_high_performance,F_58_Y,single,True,True,True,True,True,"[20, 25, 30, 35, 40, 42]","['Active', 'Inactive']","20C:nVmax=0.01,nKm=-0.06; 25C:nVmax=-0.00,nKm=0.01; 30C:nVmax=0.01,nKm=0.03; 35C:nVmax=-0.00,nKm=-0.09; 40C:nVmax=0.08,nKm=0.68; 42C:nVmax=0.00,nKm=-0.23",3359,7,
+"F58Y,L199S,Q274T",42C_high_performance,L_199_S,single,True,False,True,True,False,"[20, 25, 30, 35, 40, 42]",['Active'],,1854,7,
+"F58Y,L199S,Q274T",42C_high_performance,Q_274_T,single,False,False,False,False,False,[],[],,2609,9,
+"F58Y,L199S,Q274T",42C_high_performance,"F58Y,L199S",double,False,,False,False,,[],[],,,,0.0
+"F58Y,L199S,Q274T",42C_high_performance,"F58Y,Q274T",double,False,,False,False,,[],[],,,,0.0
+"F58Y,L199S,Q274T",42C_high_performance,"L199S,Q274T",double,False,,False,False,,[],[],,,,0.0
+"F58Y,L199S,Q274T",42C_high_performance,"F58Y,L199S,Q274T",full_variant,False,,False,False,,[],[],,,,
+"I45V,L199E,T261L",42C_high_performance,I_45_V,single,True,True,True,True,True,"[20, 25, 30, 35, 40, 42]","['Active', 'Inactive']","20C:nVmax=-0.01,nKm=-0.05; 25C:nVmax=-0.00,nKm=-0.06; 30C:nVmax=0.01,nKm=0.03; 35C:nVmax=0.01,nKm=-0.17; 40C:nVmax=0.07,nKm=0.42; 42C:nVmax=0.01,nKm=-0.17",2835,10,
+"I45V,L199E,T261L",42C_high_performance,L_199_E,single,False,False,False,False,False,[],[],,1854,7,
+"I45V,L199E,T261L",42C_high_performance,T_261_L,single,False,False,False,True,False,[35],['Inactive'],,2695,7,
+"I45V,L199E,T261L",42C_high_performance,"I45V,L199E",double,False,,False,False,,[],[],,,,0.0
+"I45V,L199E,T261L",42C_high_performance,"I45V,T261L",double,False,,False,False,,[],[],,,,0.0
+"I45V,L199E,T261L",42C_high_performance,"L199E,T261L",double,False,,False,False,,[],[],,,,0.0
+"I45V,L199E,T261L",42C_high_performance,"I45V,L199E,T261L",full_variant,False,,False,False,,[],[],,,,
+"V29K,A148F,L199V",42C_high_performance,A_148_F,single,False,False,False,False,False,[],[],,1265,7,
+"V29K,A148F,L199V",42C_high_performance,L_199_V,single,True,True,True,True,True,"[20, 25, 30, 35, 40, 42]","['Active', 'Inactive']","20C:nVmax=0.02,nKm=0.06; 25C:nVmax=0.02,nKm=0.21; 30C:nVmax=-0.00,nKm=-0.14; 35C:nVmax=0.02,nKm=-0.03; 40C:nVmax=0.08,nKm=0.18; 42C:nVmax=0.04,nKm=-0.13",1854,7,
+"V29K,A148F,L199V",42C_high_performance,V_29_K,single,False,False,False,False,False,[],[],,2445,8,
+"V29K,A148F,L199V",42C_high_performance,"A148F,L199V",double,False,,False,False,,[],[],,,,0.0
+"V29K,A148F,L199V",42C_high_performance,"V29K,A148F",double,False,,False,False,,[],[],,,,0.0
+"V29K,A148F,L199V",42C_high_performance,"V29K,L199V",double,False,,False,False,,[],[],,,,0.0
+"V29K,A148F,L199V",42C_high_performance,"V29K,A148F,L199V",full_variant,False,,False,False,,[],[],,,,
+"M180S,T193M",42C_high_performance,M_180_S,single,True,False,True,True,False,"[35, 42]",['Inactive'],,3029,9,
+"M180S,T193M",42C_high_performance,T_193_M,single,False,False,False,False,False,[],[],,1850,7,
+"M180S,T193M",42C_high_performance,"M180S,T193M",double,False,,False,False,,[],[],,,,0.0
+"M180S,T193M",42C_high_performance,"M180S,T193M",full_variant,False,,False,False,,[],[],,,,
+"V29A,F58Y,T261L",42C_high_performance,F_58_Y,single,True,True,True,True,True,"[20, 25, 30, 35, 40, 42]","['Active', 'Inactive']","20C:nVmax=0.01,nKm=-0.06; 25C:nVmax=-0.00,nKm=0.01; 30C:nVmax=0.01,nKm=0.03; 35C:nVmax=-0.00,nKm=-0.09; 40C:nVmax=0.08,nKm=0.68; 42C:nVmax=0.00,nKm=-0.23",3359,7,
+"V29A,F58Y,T261L",42C_high_performance,T_261_L,single,False,False,False,True,False,[35],['Inactive'],,2695,7,
+"V29A,F58Y,T261L",42C_high_performance,V_29_A,single,True,True,True,True,True,"[20, 25, 30, 35, 40, 42]","['Active', 'Inactive']","20C:nVmax=0.01,nKm=0.09; 25C:nVmax=0.03,nKm=0.13; 30C:nVmax=0.02,nKm=0.02; 35C:nVmax=0.01,nKm=-0.22; 40C:nVmax=0.09,nKm=0.58; 42C:nVmax=0.03,nKm=-0.07",2445,8,
+"V29A,F58Y,T261L",42C_high_performance,"F58Y,T261L",double,False,,False,False,,[],[],,,,0.0
+"V29A,F58Y,T261L",42C_high_performance,"V29A,F58Y",double,True,,True,True,,[],[],,,,3.0
+"V29A,F58Y,T261L",42C_high_performance,"V29A,T261L",double,False,,False,False,,[],[],,,,0.0
+"V29A,F58Y,T261L",42C_high_performance,"V29A,F58Y,T261L",full_variant,False,,False,False,,[],[],,,,
+"M180S,A182M,T186D",temperature_robust,A_182_M,single,False,False,False,False,False,[],[],,2351,8,
+"M180S,A182M,T186D",temperature_robust,M_180_S,single,True,False,True,True,False,"[35, 42]",['Inactive'],,3029,9,
+"M180S,A182M,T186D",temperature_robust,T_186_D,single,False,False,False,False,False,[],[],,2323,8,
+"M180S,A182M,T186D",temperature_robust,"M180S,A182M",double,False,,False,False,,[],[],,,,0.0
+"M180S,A182M,T186D",temperature_robust,"A182M,T186D",double,False,,False,False,,[],[],,,,0.0
+"M180S,A182M,T186D",temperature_robust,"M180S,T186D",double,False,,False,False,,[],[],,,,0.0
+"M180S,A182M,T186D",temperature_robust,"M180S,A182M,T186D",full_variant,False,,False,False,,[],[],,,,
+"A84F,R118Q,Q274A",temperature_robust,A_84_F,single,False,False,False,False,False,[],[],,1397,7,
+"A84F,R118Q,Q274A",temperature_robust,Q_274_A,single,False,False,False,False,False,[],[],,2609,9,
+"A84F,R118Q,Q274A",temperature_robust,R_118_Q,single,False,False,False,False,False,[],[],,1837,7,
+"A84F,R118Q,Q274A",temperature_robust,"A84F,Q274A",double,False,,False,False,,[],[],,,,0.0
+"A84F,R118Q,Q274A",temperature_robust,"A84F,R118Q",double,False,,False,False,,[],[],,,,0.0
+"A84F,R118Q,Q274A",temperature_robust,"R118Q,Q274A",double,False,,False,False,,[],[],,,,0.0
+"A84F,R118Q,Q274A",temperature_robust,"A84F,R118Q,Q274A",full_variant,False,,False,False,,[],[],,,,
+"M180S,R238K,Q274A",temperature_robust,M_180_S,single,True,False,True,True,False,"[35, 42]",['Inactive'],,3029,9,
+"M180S,R238K,Q274A",temperature_robust,Q_274_A,single,False,False,False,False,False,[],[],,2609,9,
+"M180S,R238K,Q274A",temperature_robust,R_238_K,single,False,False,False,False,False,[],[],,1541,7,
+"M180S,R238K,Q274A",temperature_robust,"M180S,Q274A",double,False,,False,False,,[],[],,,,0.0
+"M180S,R238K,Q274A",temperature_robust,"M180S,R238K",double,False,,False,False,,[],[],,,,0.0
+"M180S,R238K,Q274A",temperature_robust,"R238K,Q274A",double,False,,False,False,,[],[],,,,0.0
+"M180S,R238K,Q274A",temperature_robust,"M180S,R238K,Q274A",full_variant,False,,False,False,,[],[],,,,
+"A84F,A148E,M180S",temperature_robust,A_84_F,single,False,False,False,False,False,[],[],,1397,7,
+"A84F,A148E,M180S",temperature_robust,A_148_E,single,False,False,False,False,False,[],[],,1265,7,
+"A84F,A148E,M180S",temperature_robust,M_180_S,single,True,False,True,True,False,"[35, 42]",['Inactive'],,3029,9,
+"A84F,A148E,M180S",temperature_robust,"A84F,A148E",double,False,,False,False,,[],[],,,,0.0
+"A84F,A148E,M180S",temperature_robust,"A84F,M180S",double,False,,False,False,,[],[],,,,0.0
+"A84F,A148E,M180S",temperature_robust,"A148E,M180S",double,False,,False,False,,[],[],,,,0.0
+"A84F,A148E,M180S",temperature_robust,"A84F,A148E,M180S",full_variant,False,,False,False,,[],[],,,,
+"R118Q,T138E,M180S",temperature_robust,M_180_S,single,True,False,True,True,False,"[35, 42]",['Inactive'],,3029,9,
+"R118Q,T138E,M180S",temperature_robust,R_118_Q,single,False,False,False,False,False,[],[],,1837,7,
+"R118Q,T138E,M180S",temperature_robust,T_138_E,single,False,False,False,False,False,[],[],,3073,9,
+"R118Q,T138E,M180S",temperature_robust,"R118Q,M180S",double,False,,False,False,,[],[],,,,0.0
+"R118Q,T138E,M180S",temperature_robust,"T138E,M180S",double,False,,False,False,,[],[],,,,0.0
+"R118Q,T138E,M180S",temperature_robust,"R118Q,T138E",double,False,,False,False,,[],[],,,,0.0
+"R118Q,T138E,M180S",temperature_robust,"R118Q,T138E,M180S",full_variant,False,,False,False,,[],[],,,,
+"A84F,M180S,T186D",temperature_robust,A_84_F,single,False,False,False,False,False,[],[],,1397,7,
+"A84F,M180S,T186D",temperature_robust,M_180_S,single,True,False,True,True,False,"[35, 42]",['Inactive'],,3029,9,
+"A84F,M180S,T186D",temperature_robust,T_186_D,single,False,False,False,False,False,[],[],,2323,8,
+"A84F,M180S,T186D",temperature_robust,"A84F,M180S",double,False,,False,False,,[],[],,,,0.0
+"A84F,M180S,T186D",temperature_robust,"A84F,T186D",double,False,,False,False,,[],[],,,,0.0
+"A84F,M180S,T186D",temperature_robust,"M180S,T186D",double,False,,False,False,,[],[],,,,0.0
+"A84F,M180S,T186D",temperature_robust,"A84F,M180S,T186D",full_variant,False,,False,False,,[],[],,,,

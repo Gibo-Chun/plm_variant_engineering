@@ -24,6 +24,7 @@ models/                         PLM checkpoint directory (weights are not commit
 output/                         Output directory (generated files are not committed)
 tools/                          Migration / repair scripts
 tests/                          Smoke tests
+reviewer_response/               Reviewer-response analyses, aggregate results and validation
 ```
 
 ## One Environment
@@ -94,6 +95,10 @@ python scripts/evaluate_mini_tem1_temperature.py
 The vendored OpenFold code is limited to parsing user-submitted PDB/CIF files into DPLM-2 structure tokens. No AlphaFold/ESMFold structure-prediction stack or structure-prediction decoder is shipped with this repository.
 
 Candidate screening and SAE analysis scripts remain under `scripts/`; see `docs/scripts_index.md` for the entry points. Most candidate scripts read `output/conditioned_training/candidates/` and `output/conditioned_training/top2_16k/`, so they can reuse previously generated results or be re-run after preparing a manifest and embeddings.
+
+## Reviewer Response
+
+`reviewer_response/` contains the analyses produced while answering the reviewers of the TEM-1 temperature manuscript: non-PLM baselines, substitution-novelty and distance-stratified holdouts, the fixed-8k position-held-out retraining experiment with matched non-PLM heads, the variant-novelty audit, coverage and training-size analyses, and the test-set observed-versus-predicted comparison. Aggregate tables, figure PDFs, per-variant predictions and the validation report are committed under `reviewer_response/results/`; raw assay tables, manifests and embedding caches are referenced through `PLM_*` variables. See `reviewer_response/README.md` for the comment-by-comment map and the data requirements.
 
 ## Data And Models
 

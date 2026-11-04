@@ -1,0 +1,25 @@
+{
+  "position_universe": 263,
+  "fractions": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "train_budget": 8000,
+  "activity_counts": {
+    "active": 3600,
+    "inactive": 4400
+  },
+  "canonical_validation_test_reserved": true,
+  "nested_positions_per_seed": true,
+  "n_task_seed_fraction_configurations": 72,
+  "n_unique_training_heads": 90,
+  "primary_evaluation": "canonical validation+test, exclusive held positions",
+  "note": "5% pure-held groups are small; no configurations filtered by kinetic outcomes"
+}

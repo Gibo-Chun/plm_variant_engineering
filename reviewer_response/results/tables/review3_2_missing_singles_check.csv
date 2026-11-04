@@ -1,0 +1,4 @@
+single_mutant,rows_as_exact_genotype,rows_within_any_genotype,genotypes_containing_it,present_anywhere_in_table
+M_180_S,0,2,1,True
+A_182_M,0,0,0,False
+T_186_D,0,0,0,False

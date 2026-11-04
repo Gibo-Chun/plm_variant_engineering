@@ -1,0 +1,5 @@
+set,model,vmax_true,vmax_total,km_true,km_total,min_training_n,max_training_n
+42C_high_performance,ESMC-600M,11,18,12,18,6153,8000
+42C_high_performance,SaProt-650M,8,18,10,18,6153,8000
+temperature_robust,ESMC-600M,18,18,18,18,6153,8000
+temperature_robust,SaProt-650M,18,18,18,18,6153,8000

@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "training_design_heads": 90,
+  "model_heads": 180,
+  "all_train_heads_unique8000": true,
+  "all_class_counts_match": true,
+  "canonical_validation_test_never_used_in_training": true,
+  "held_positions_absent_from_excluded_training": true,
+  "nested_sites_per_seed": true,
+  "prediction_metric_rows_independently_verified": 5184,
+  "summary_rows_verified": 288,
+  "activity_composition": "3600 active + 4400 inactive; matched full/excluded heads",
+  "sparse_groups_not_filtered_by_performance": true
+}

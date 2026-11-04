@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "checks": {
+    "baseline_metric_comparisons": 624,
+    "baseline_mae_rows_recomputed_from_saved_predictions": 288,
+    "novel_holdout_metric_comparisons": 720,
+    "hamming_metric_comparisons": 162,
+    "hamming_mae_rows_recomputed_from_saved_predictions": 324,
+    "hamming_mae_formula": "mean(abs(predicted_log10_label - observed_log10_label))",
+    "mae_is_nonnegative": true,
+    "coverage_correlation_comparisons": 18,
+    "learning_r2_rows_rederived_from_rmse_and_label_variance": 240,
+    "learning_summary_rows": 42,
+    "test_pred_obs_rows_recomputed_from_saved_predictions": 36,
+    "handover_rows_verified": "skipped (handover CSVs are not redistributed)",
+    "fixed_coverage_intervals": [
+      "<50",
+      "50\u201379",
+      "80\u2013109",
+      "110\u2013139",
+      "\u2265140"
+    ],
+    "coverage_position_rows_rebinned": 8670,
+    "coverage_interval_temperature_rows_verified": 180,
+    "coverage_interval_summary_rows": 30,
+    "minimum_positions_per_interval_per_temperature": 14,
+    "cata_definition_rows_checked": "skipped (raw assay CSV not bundled)",
+    "figure_files_verified": 25,
+    "coverage_pdf_axes_show_real_counts_not_quintiles": true,
+    "all_current_chart_pdfs_show_rho_mae_and_r2": true,
+    "document_links_checked": "checked 0 bundled document(s)",
+    "current_response_and_captions_use_mae_and_r2": true,
+    "python_sources_parse": true
+  }
+}

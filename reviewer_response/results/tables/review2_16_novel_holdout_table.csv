@@ -1,0 +1,9 @@
+model,group_all_seen,group_all_unseen,group_mixed,holdout_active_only,holdout_all
+Frozen-PLM ridge (SaProt-650M),0.774,0.586,0.585,0.597,0.773
+Frozen-PLM ridge (ESMC-600M),0.773,0.602,0.589,0.588,0.772
+Frozen-PLM ridge (DPLM-2-650M),0.74,0.496,0.515,0.533,0.738
+Substitution-identity ridge (no PLM),0.747,,0.496,0.544,0.738
+Residue-wise property ridge (no PLM),0.703,0.374,0.485,0.487,0.7
+Physicochemical-property ridge (no PLM),0.666,0.419,0.508,0.416,0.666
+Hamming-distance-to-WT mean,0.513,0.105,0.393,0.236,0.514
+Additive measured single-mutant effects,0.124,,0.035,0.087,0.121

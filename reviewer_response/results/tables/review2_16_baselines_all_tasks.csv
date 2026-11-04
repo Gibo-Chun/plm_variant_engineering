@@ -1,0 +1,937 @@
+task,baseline,baseline_key,split,subset,n,spearman,r2,rmse,mae
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.5039659553649392,0.4983498265869476,0.5989968821577211,0.4360213042766134
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3890,0.09636417056783782,-0.22865359327955903,0.5142015580114508,0.3625636521297696
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.4673242340957205,0.47223347993592313,0.621004206945862,0.45168866893212195
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3887,0.03684121703069476,-0.25637125780834613,0.5344587288117676,0.3748290342602717
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.4868062887596265,0.5141609085532313,0.5894816717145192,0.4294096640945059
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3890,0.06689826838625931,-0.2570377469626308,0.5201071452826688,0.3688715498599375
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.46259796475113474,0.49249197740797646,0.6089688526192374,0.44151545204388887
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3887,0.028795316239373082,-0.2657271492837958,0.5364450299386481,0.37735476665299916
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.47806682684124213,0.4339912133996501,0.6362615293906568,0.4603691045100506
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3890,0.0851305622098187,-0.283066178746028,0.5254642683447035,0.3716241320103747
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.4556836342084308,0.421272196032351,0.6502955737286025,0.47230700910468065
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3887,0.05629860363877156,-0.29212805253384855,0.5420108193678598,0.38171549319081893
+TEM1_temp_20_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.4713095853752486,0.4284909593666225,0.6393455267124105,0.4620237615259031
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3890,0.07851723947936302,-0.31671678690895533,0.532310272038304,0.37722603507875047
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.4567110126972375,0.4047750535596252,0.6594990683675614,0.4739101811586497
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3887,0.06392378848983514,-0.29813316983984683,0.5432688470152741,0.38191111726041355
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4770,0.47083291048497006,0.4305332421278093,0.6359141691922007,0.4591473755972905
+TEM1_temp_20_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4768,0.44848934683816455,0.4049001877089696,0.6530135895725435,0.46848447989364195
+TEM1_temp_20_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.42926861853852283,0.32144069861318325,0.6966553593640543,0.5331313325052633
+TEM1_temp_20_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3890,0.07086920605549064,-0.6280458938035014,0.5919049641280044,0.43755152149665816
+TEM1_temp_20_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.40854922962979984,0.3046062810402155,0.7128349846018043,0.541495116319771
+TEM1_temp_20_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3887,0.04319465185086546,-0.6341918954314816,0.6095463069350616,0.44610057377675993
+TEM1_temp_20_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.45829998759648566,0.41686179802884027,0.6458175239310858,0.4623076526246098
+TEM1_temp_20_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3890,0.09364042869595685,-0.25862454876785956,0.5204353162823028,0.36434426397332986
+TEM1_temp_20_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.42462626100287815,0.3823958092626487,0.6717825850039977,0.4809684375339513
+TEM1_temp_20_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3887,0.047418947015856555,-0.26346666487836923,0.5359657925605152,0.37406599881407326
+TEM1_temp_20_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.34325444653270093,0.2260252865881882,0.7440248903293589,0.5380423870444221
+TEM1_temp_20_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3890,0.06030207482147363,-0.6197867424193408,0.5904016746435226,0.4134177542358422
+TEM1_temp_20_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.3227534254143891,0.22443961493017806,0.7528031590290095,0.54040976588899
+TEM1_temp_20_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3887,0.009875244167267433,-0.6009308114022955,0.6033113000215086,0.4169018413043655
+TEM1_temp_20_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.023837752364732748,-0.231972623538526,0.9386952215579004,0.6200384937781859
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3890,0.055426256287637504,-0.03866688303535182,0.4727775034936661,0.311990154978502
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,971,,,,
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,test,all,4861,-0.0022108158676341387,-0.21492335281254293,0.9422107698074933,0.6240991109338835
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,test,active_only,3887,0.028636915152466066,-0.03522785638569825,0.48514677974807413,0.3185707197219636
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,974,,,,
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_20_log10Km_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.8645665709078443,0.6921358495353835,0.6289158264789693,0.4159185264709432
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3850,0.7808704034226923,0.0069369181501617305,0.3435611394763125,0.2605939743425939
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8665412122828002,0.7060216384121212,0.5992529668958141,0.39965343764720446
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3927,0.7843353960608735,0.010678922621962683,0.34764685582506305,0.2622203422861607
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.8620311767059554,0.7025545090398504,0.6181824317846257,0.41035650394944295
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3850,0.782330288169215,-0.07428860251084468,0.3573354475086731,0.26982715637652904
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.8670111400167155,0.739677984467899,0.5639076150634991,0.38242478771382366
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3927,0.7812088030694816,0.011498951528894574,0.3475027471142492,0.2643716044179471
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.8109742678331475,0.6118300105861072,0.7061938670740343,0.47256876575777595
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3850,0.697485900869213,-0.2827550754200392,0.3904698331843931,0.29675330707005093
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.8078420579712777,0.6273735042677888,0.6746668577994461,0.45464977973332943
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3927,0.6905507280190396,-0.25987832659556687,0.3923141544502285,0.29627453758724476
+TEM1_temp_20_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.8199184194605759,0.628570953881822,0.6907977196039818,0.45039436623923107
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3850,0.7168901773914826,-0.047857394582253354,0.35291222871855565,0.27027933585179315
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.8124032780020366,0.6350452718908541,0.66768559640756,0.435731317275494
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3927,0.7070953080781572,-0.14370190413731265,0.3737886389016111,0.2757091628463936
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4789,0.8236392098551656,0.639805213419433,0.6779552649773768,0.444488154793861
+TEM1_temp_20_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4789,0.8144820692348765,0.6366742934071984,0.6622946430267865,0.43293545579183423
+TEM1_temp_20_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6933010344394338,0.4357963448443529,0.8513946394387119,0.6445362362638959
+TEM1_temp_20_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3850,0.5519676690832713,-1.8277307307252628,0.5797418364055481,0.46257752901547916
+TEM1_temp_20_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6851118108902441,0.4567472895331517,0.8146169854407362,0.6223069221682569
+TEM1_temp_20_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3927,0.5280605903577406,-1.728896541517552,0.5773819600433014,0.4646797635824224
+TEM1_temp_20_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.7516742923324634,0.5558337558013428,0.7554152339460803,0.5129639781372363
+TEM1_temp_20_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3850,0.6325991811657625,-0.32355921045142044,0.39663159220189026,0.31739262785230365
+TEM1_temp_20_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.756356109055897,0.56521294824521,0.7287705451175315,0.4941182419538155
+TEM1_temp_20_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3927,0.6315309872718915,-0.41514070513701484,0.4157856405831061,0.3210123520878577
+TEM1_temp_20_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.5024057354836245,0.2921472036480568,0.9536399576681784,0.6966449652029776
+TEM1_temp_20_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3850,0.32677541524040105,-2.087533115362437,0.6057890629506076,0.4757922165322417
+TEM1_temp_20_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.4894987633640769,0.3113803144132983,0.9171539212195028,0.666954861731589
+TEM1_temp_20_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3927,0.313644495132861,-1.8607009582238172,0.5911611778216388,0.46718383717970413
+TEM1_temp_20_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.10601832701507405,-0.41799594732486867,1.3497410567552854,0.8204485217100826
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3850,0.0732113997979299,-0.46357728836753065,0.41708392017434776,0.292243488595071
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,1011,,,,
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.11478114682622598,-0.39620114387229965,1.3059498657017674,0.7803581706246495
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,active_only,3927,0.07589894089389818,-0.45004185986747514,0.420881604907879,0.2906994596614414
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,934,,,,
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_20_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7468896109978899,0.6590406794642478,1.1031990467561763,0.7561143914981374
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3876,0.5513148324359276,-0.39776240311650524,0.6600403690800285,0.4980447535216616
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.7316529240633468,0.6436774432191823,1.122152172836429,0.767155902271309
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3901,0.5339743357383362,-0.5392667767386781,0.6889288754299385,0.513805767242892
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.7462292155062591,0.6810856920167838,1.0669390154085396,0.7301726122899259
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3876,0.5516353693903457,-0.4202747383244507,0.6653344366284127,0.49766752617895005
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.7255199491037089,0.6769544938933905,1.0684690551697895,0.7341287742976028
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3901,0.519746567737995,-0.5384745216149376,0.6887515579924851,0.515709192446946
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.7106405891231564,0.5753489753773526,1.231171865739974,0.8388113125203059
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3876,0.5017059997402002,-0.6182839104411368,0.7102008360989542,0.539769391869017
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.6911307590666321,0.585174255405333,1.2107736126035151,0.8253293299020207
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3901,0.47671493553221983,-0.7771278131280073,0.7402471977569154,0.5540866771666584
+TEM1_temp_20_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.7133134499962014,0.5986675601901085,1.1968913466331548,0.8032707531944705
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3876,0.5056719292184364,-0.5094072465776307,0.6858940516068562,0.5082748292780013
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.6909569570512372,0.5896392677346539,1.2042398507693326,0.8089387839074931
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3901,0.47785821028741454,-0.6923234552220001,0.7223690443914257,0.528182684893915
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4753,0.7140849079228184,0.6016222465701125,1.1843040936494265,0.7954674728121471
+TEM1_temp_20_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4776,0.6884456576579435,0.5904515903122813,1.1941645222350945,0.8016101591588565
+TEM1_temp_20_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6069611283140958,0.4142869483989021,1.4459225980085793,1.0919963107991337
+TEM1_temp_20_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3876,0.39216294009744074,-2.389898627185625,1.0278912678993857,0.8033778328449495
+TEM1_temp_20_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.5856478247761935,0.4127435066670272,1.4406019904441747,1.100217899709566
+TEM1_temp_20_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3901,0.35958428566507245,-2.4885642482325308,1.0371481641078213,0.823582624688542
+TEM1_temp_20_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.6546897638595133,0.5407535484315689,1.2803405463636006,0.8757210068471348
+TEM1_temp_20_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3876,0.43478652980292154,-0.679416972436697,0.7234909285076577,0.5557787434094161
+TEM1_temp_20_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6438645644221339,0.5332295578699319,1.2843452095470094,0.8730133806781204
+TEM1_temp_20_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3901,0.42836953886519136,-0.7671652772064266,0.738169377588468,0.5636750176163154
+TEM1_temp_20_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.44857499361132497,0.28969592252082,1.5922994618255994,1.1227036214777113
+TEM1_temp_20_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3876,0.2196110597088995,-2.477046816745358,1.0410200408641086,0.7700511902193818
+TEM1_temp_20_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.4336805167791789,0.27728951659573486,1.5981306250724823,1.1301756496022863
+TEM1_temp_20_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,active_only,3901,0.2245419314714993,-2.4977489888750513,1.0385125757186207,0.7748110571595844
+TEM1_temp_20_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.059537555551132125,-0.33391766433172165,2.182062100775361,1.2736514192582162
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,validation,active_only,3876,0.062128575594506595,-0.17551230941554663,0.605295453342526,0.40964615594993825
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,validation,inactive_only,985,,,,
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,test,all,4861,0.04527002108907476,-0.31354719982653534,2.154531947551188,1.2462485788129332
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,test,active_only,3901,0.029579671188965505,-0.18626577196243277,0.604795345086911,0.40184530343830477
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,test,inactive_only,960,,,,
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_20_log10Cata,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.5885609382265311,0.545834879151756,0.7160097638888421,0.5238197725407516
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3917,0.2638504034259232,0.022783528528665054,0.6133294484575333,0.441168167999914
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.6005257089730439,0.5465189320489139,0.7223584310244432,0.5275844534678799
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3860,0.26242002734443265,-0.016863623226932134,0.6113751230860883,0.435825818104243
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.5807682848932334,0.5608714510005315,0.70405711542855,0.5211474026458591
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3917,0.25514363718481325,-0.009681640137074288,0.6234342500465485,0.4537175041834429
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.5982094770607514,0.5763815785287123,0.698169037021228,0.5111209054677749
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3860,0.2607174508977402,-0.009208401689588808,0.6090694777233145,0.43710518712414625
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.5600497835603384,0.4903003329642257,0.7585238322375409,0.5541596775551785
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3917,0.2348722707019063,-0.036961702817876585,0.6318002403363768,0.4564332769243949
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.576545410657014,0.4852683941848862,0.7695973854168047,0.5619350190290726
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3860,0.24677452670279762,-0.06476070892271957,0.6256081761498221,0.44861468034019814
+TEM1_temp_25_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.5494676159321747,0.49104409197613874,0.7579702072997526,0.5548942185500286
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3917,0.20952298670657366,-0.04261076773385475,0.6335188346343547,0.45171527611073903
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.567944772742245,0.49341609245367457,0.7634821019076021,0.5595122402654423
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3860,0.22320763355358195,-0.0520305272418613,0.6218570733991213,0.4422913659538457
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4787,0.5462282877373683,0.4915093498457047,0.7537283984179013,0.5518082308952417
+TEM1_temp_25_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4756,0.56575142587871,0.4976458709381818,0.7552279310509504,0.5542413777516885
+TEM1_temp_25_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.5022085691183888,0.3695178601358584,0.8436230743764921,0.6525054527203786
+TEM1_temp_25_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3917,0.18829367578915754,-0.375522560807098,0.7276663417976184,0.5474008842751709
+TEM1_temp_25_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.5080205212286684,0.3678177689482467,0.8528925248692368,0.6589616019327333
+TEM1_temp_25_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3860,0.17790198130243168,-0.4174769917650276,0.7218291504568288,0.5420426460961966
+TEM1_temp_25_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.5206759080608002,0.444603064554723,0.7917968964316449,0.575401755506625
+TEM1_temp_25_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3917,0.19668354232876467,-0.06389968438151539,0.6399540150552542,0.46007060450225934
+TEM1_temp_25_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.5431846531614045,0.4585346454556042,0.7893298058787949,0.5696462313195787
+TEM1_temp_25_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3860,0.2219470113340343,-0.07369181802045222,0.6282264673398391,0.44422938499793924
+TEM1_temp_25_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.3968828386004717,0.2743434659938032,0.9050604989040084,0.6605151859943846
+TEM1_temp_25_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3917,0.10833099274166812,-0.3765770507764963,0.7279452066735622,0.5196545420285695
+TEM1_temp_25_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.386125737296813,0.2625576142508149,0.921164544260406,0.673689177144339
+TEM1_temp_25_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3860,0.0853618356284506,-0.4310181241708273,0.725268765832409,0.5185873693776595
+TEM1_temp_25_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.06158520724692562,-0.1816665326919238,1.15494026722565,0.7880345965102582
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3917,0.029022808021001042,-0.050735262227303624,0.6359823772829185,0.43799204542398024
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,944,,,,
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.057224484916628744,-0.19756574116623526,1.1738776865238911,0.8061262142313963
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,test,active_only,3860,0.020465006025136782,-0.0332824362393902,0.6162911499465586,0.4303188127107054
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,1001,,,,
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_25_log10Km_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.8351024802535534,0.676446566868651,0.6147548783132463,0.40771589436616407
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3900,0.7186752598648949,-1.4662428156190002,0.342746896967508,0.2565524608660967
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8304253318600663,0.6684697936518162,0.6267238058467889,0.41858231538216584
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3877,0.7137182328346783,-1.3548061398379092,0.3562998796659769,0.26468957952534317
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.8304283649134363,0.7054961180589707,0.5865087415623685,0.3885725817300733
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3900,0.7123580209187892,-1.4540062700174023,0.3418955506901298,0.25286282068643817
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.8280431329087209,0.6935555930309958,0.6025463904900901,0.39986861401981494
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3877,0.7087823231378251,-1.2867024747386329,0.35110978008358623,0.25991838224960534
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.7806622649303987,0.6132906438324948,0.6720805349263022,0.4423262835333706
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3900,0.6309296058258264,-1.9440983165853,0.37448270876496975,0.2764470495321812
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.7587107375392624,0.59393450518245,0.6936057473137851,0.45858658520043866
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3877,0.601499232450672,-1.7843356927393756,0.3874350374136883,0.28545387402495864
+TEM1_temp_25_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.7763616453813457,0.6014134603699974,0.6823234412267506,0.4335254166651547
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3900,0.6278736125087306,-1.6433867568564469,0.35484277751818866,0.25493625277127974
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.7641188182480956,0.6019286681380398,0.6867443427354842,0.4391540035350998
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3877,0.6155018313238371,-1.3615918613982827,0.356812875717423,0.2572738682144476
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4768,0.779044986827413,0.6088448789793243,0.6703547844717019,0.4265536466650915
+TEM1_temp_25_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4766,0.7714039062924858,0.6107253356875588,0.6736481104352181,0.431548387775189
+TEM1_temp_25_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6713738406305997,0.4375453762336944,0.8105367733647645,0.6090225140221005
+TEM1_temp_25_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3900,0.49503434435896876,-5.467392224616795,0.5550348018520556,0.44004989333641836
+TEM1_temp_25_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.673818801036529,0.43030700550110434,0.8215520412231571,0.6160075432772107
+TEM1_temp_25_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3877,0.5065378133353494,-4.804852062968698,0.5594144419625326,0.4429732438427657
+TEM1_temp_25_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.735708291593432,0.5630408546184589,0.7144130748959627,0.46979792621787547
+TEM1_temp_25_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3900,0.5725304117307535,-2.020818886897779,0.37933067081088545,0.2833933917375711
+TEM1_temp_25_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.7223607584742976,0.5589391611142505,0.7228761381804588,0.47674139758437484
+TEM1_temp_25_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3877,0.5540847364151111,-1.6732474518798797,0.37962751026902253,0.28539240993665055
+TEM1_temp_25_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4861722704499229,0.302445477285486,0.9026472367160915,0.617277433442242
+TEM1_temp_25_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3900,0.29370380184955464,-5.712408573182347,0.5654507790705441,0.40822678450021843
+TEM1_temp_25_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.49917374447371804,0.3230099570768593,0.8955828741028137,0.6160879510173541
+TEM1_temp_25_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3877,0.29708826621299284,-4.677899629803427,0.553263412939168,0.40742009730643275
+TEM1_temp_25_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.1300349795760869,-0.2754697664061956,1.2205738516707452,0.6623619813911861
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3900,0.09022177484803255,-0.27623213447120976,0.24655876888583045,0.1645991344761169
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,961,,,,
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.13779298247595434,-0.2975523295551725,1.239872650787398,0.6817741036442272
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,active_only,3877,0.09905620264014357,-0.27525069787164647,0.262201928045435,0.17209728398181479
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,984,,,,
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_25_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7087265530248711,0.6570118582566846,1.23841990993871,0.8515786436424533
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3837,0.45293843851380877,-0.228142646056692,0.7766876814274791,0.5782183580758797
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.6867890983517463,0.667596930484681,1.1748650308415554,0.8191435800210436
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3940,0.448408013253127,-0.24627258223320414,0.757897870308198,0.5743930933004254
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.7042467568757699,0.6859726682330386,1.184982938575995,0.8249812049293465
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3837,0.44098490468469087,-0.2264098907615304,0.7761395835642748,0.5756720936594296
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.6863613044739633,0.6897058345860584,1.1351212904692083,0.7948009186496928
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3940,0.44555226735628095,-0.2506580619827983,0.7592301739230223,0.572835177154786
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.678493337659973,0.5935927091953752,1.348059676233308,0.9146031609973381
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3837,0.41317042760806016,-0.3765461928231566,0.822275604903127,0.6104800964659286
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.6549409479831327,0.6171934431790548,1.2607969474105367,0.8769874789680603
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3940,0.40230021512787617,-0.43654575356880865,0.8136992162533708,0.6122716493583119
+TEM1_temp_25_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.6816622728129318,0.5886838345388424,1.3561766482089914,0.8982486333502612
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3837,0.4148527923981149,-0.273151941514701,0.7907917492132157,0.5682503895051069
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.6602269016109319,0.6212305967434952,1.2541310189505084,0.847614620234208
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3940,0.41707335521561256,-0.2530291328268197,0.7599495296630522,0.5622888947822872
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4764,0.6798851924709254,0.5937845615734454,1.334305869643235,0.8832586353533689
+TEM1_temp_25_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4768,0.6596346630561293,0.6302947641679797,1.2274861288540635,0.8330074464980413
+TEM1_temp_25_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.5832249025639887,0.43152465327664147,1.594351925009397,1.2298204101862742
+TEM1_temp_25_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3837,0.3122644657554743,-1.7379894793262296,1.1596792824456403,0.9170765349287554
+TEM1_temp_25_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.5716567918170561,0.4390605681410775,1.5262070306583038,1.175206670765584
+TEM1_temp_25_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3940,0.31788798939947643,-1.7285342389065326,1.1214214795996797,0.8951101560902021
+TEM1_temp_25_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.6312520435547265,0.5374880838842184,1.4381024826843596,0.9725164577634682
+TEM1_temp_25_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3837,0.36657867513570375,-0.41912480848924516,0.8348958594093452,0.6184583822726923
+TEM1_temp_25_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6181210000054168,0.5632878538070568,1.346644929621217,0.92404557873507
+TEM1_temp_25_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3940,0.3719780465882007,-0.4876889742692301,0.8280570107950793,0.6187343178080574
+TEM1_temp_25_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4482098575659015,0.3129027854190908,1.7528205928075036,1.2407536087330484
+TEM1_temp_25_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3837,0.18680297738859594,-1.6988529468708409,1.1513612847218238,0.8440430001763587
+TEM1_temp_25_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.43274807904408086,0.3192965393019105,1.6812583101461618,1.1778004475651533
+TEM1_temp_25_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,active_only,3940,0.1867369159391652,-1.658854363234611,1.1070097380226922,0.8140539295140593
+TEM1_temp_25_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.12372868982587838,-0.22943785776134518,2.344669661125708,1.4188763420714365
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,validation,active_only,3837,0.05459644411151266,-0.12576752716703932,0.743611966018474,0.5036394081450182
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,validation,inactive_only,1024,,,,
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,test,all,4861,0.08821867765775679,-0.22212596253034,2.252752341808037,1.333035330331833
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,test,active_only,3940,0.03927056867836746,-0.18655202780668811,0.739515973674574,0.4987334380750906
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,test,inactive_only,921,,,,
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_25_log10Cata,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7064809666024827,0.5544866345314317,0.7161715805249924,0.5354020576883911
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3861,0.47106696652623636,0.19264596750620055,0.6384761317334365,0.46822676136323427
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.7077321978789927,0.5518151019288062,0.7109047219417555,0.532398280601552
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3916,0.4880962610259333,0.21716039540093912,0.6367834468256408,0.4711945356859464
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.7014494692387411,0.5815099238059485,0.6941115903036701,0.5195471301967653
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3861,0.4619753603856316,0.20080801381899693,0.6352405562933918,0.4693654422455115
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.706457053618264,0.5750334863971163,0.6922455053212868,0.5200015531278105
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3916,0.4805191574972214,0.215319168061071,0.6375318597128437,0.47199095362294585
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.6529831421489476,0.49548767321467213,0.7621186777832238,0.5725187780093124
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3861,0.39207198199065857,0.11233887776263607,0.6694779178228405,0.49228668404955556
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.669760288086266,0.4964371631164817,0.7535457510672173,0.5681588062117434
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3916,0.4319189661210726,0.15303760532577848,0.6623498387730041,0.49430394285485935
+TEM1_temp_30_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.6671451236348557,0.4893735403181153,0.7667227894610521,0.5678125630704501
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3861,0.43045466821616596,0.14110468357302242,0.6585409327580086,0.4815844116898598
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.6617954421844007,0.4753083591826899,0.7691921833650924,0.5739341859965388
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3916,0.4250367517085215,0.12611249477357434,0.6727955896485177,0.4978275354459843
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4773,0.6666242871362098,0.4924049043716091,0.7612475212218193,0.5636842511429355
+TEM1_temp_30_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4772,0.658518748446531,0.4769599296104714,0.7622948602366416,0.5680885970936804
+TEM1_temp_30_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.5819622809126563,0.3860801592809271,0.8407029067119276,0.6672615801182249
+TEM1_temp_30_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3861,0.30503489784508797,-0.17965995134960355,0.7717756550503472,0.5961433391369383
+TEM1_temp_30_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6061971821369632,0.4061557522418989,0.8183122765578776,0.6460524604756231
+TEM1_temp_30_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3916,0.35622160495504523,-0.10264293102185684,0.7557407142586337,0.5827346259134746
+TEM1_temp_30_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.631547269403034,0.46771417183204533,0.7828150491666053,0.5866448449850639
+TEM1_temp_30_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3861,0.3804054181697564,0.09525037649148538,0.6758913100257227,0.49696172157707463
+TEM1_temp_30_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6303151346516436,0.45443302024791155,0.7843444504154916,0.5870152202579333
+TEM1_temp_30_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3916,0.39749962660817684,0.10956794097084144,0.6791344557911383,0.5009674687435861
+TEM1_temp_30_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.42301456179574304,0.25077747445925425,0.9287356733894698,0.708980611149472
+TEM1_temp_30_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3861,0.15031728529217014,-0.29200516373045904,0.8076901413053754,0.6026415887833877
+TEM1_temp_30_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.46942610270427837,0.2922777543524253,0.8933347192037483,0.6830758369024613
+TEM1_temp_30_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3916,0.2209661537235684,-0.2068646691535807,0.7906506962588581,0.5952455267551123
+TEM1_temp_30_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.06221347553114335,-0.30275121128446947,1.2246654258145309,0.8835768229430324
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3861,0.042645191247119664,-0.0746648396716103,0.7366296188475837,0.5283322429827454
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,1000,,,,
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.025990892952828776,-0.3101937784736273,1.2154876653480007,0.8801647143972168
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,test,active_only,3916,0.008142870094359139,-0.08824865433275564,0.750791661092726,0.5434919928331633
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,945,,,,
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_30_log10Km_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7862625777961983,0.6604273663033037,0.6492971867974299,0.43601568659694323
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3922,0.6393287238511159,-4.039857254079387,0.39653853094886576,0.29205200600417397
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.7961189417095487,0.6867404355165202,0.6407695050075095,0.43440175887808047
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3855,0.6266431042095115,-4.316010250081405,0.39654592918213044,0.28941914385858675
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.7842929340645232,0.6815109188754297,0.6288172596723514,0.42296430274209623
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3922,0.6360770286500468,-4.106413371450646,0.3991482777356072,0.29096622350932017
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.7943470196782807,0.7006878178695296,0.6263424714778165,0.4263673178381058
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3855,0.6281760656954961,-4.264979132907732,0.39463801519141295,0.28720743897360124
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.747058598701798,0.5866341999367872,0.7163816465776335,0.4744923382451862
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3922,0.5783307752247363,-4.883878710257229,0.4284578766530028,0.3080329577391516
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.754104738083421,0.6203655062925615,0.7053951964382857,0.47508092158077625
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3855,0.5635234306422103,-4.926734797472427,0.41870518431573944,0.30345386469255936
+TEM1_temp_30_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.744563913124311,0.6078530222372851,0.697752844861048,0.4491082127387081
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3922,0.5776675796930983,-3.879154974718081,0.39016524576195266,0.27661361763028697
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.7580135181474476,0.6274668453871165,0.698766586977249,0.4553291851344655
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3855,0.5687716560262721,-4.330436764730641,0.3970836350371485,0.2783797656515693
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4773,0.7445666854687295,0.6125390669704295,0.6843205584855027,0.4408468123304502
+TEM1_temp_30_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4774,0.7603021045811584,0.6383738463901039,0.6816260206419065,0.44655971696649477
+TEM1_temp_30_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6326861010139561,0.44313821529440867,0.8314782382340419,0.6216142026393704
+TEM1_temp_30_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3922,0.42904685370635803,-9.684696045917876,0.5773741838938312,0.4546058945422389
+TEM1_temp_30_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6485767485396752,0.4510148704783331,0.8482618892906318,0.6396530147345315
+TEM1_temp_30_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3855,0.4281733770248962,-10.914735199154006,0.5936668357664133,0.46504620114189177
+TEM1_temp_30_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.6961125182534202,0.5593841224040998,0.7396176239201865,0.48557519381783476
+TEM1_temp_30_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3922,0.5168636862243609,-4.458080561445067,0.4126636794363325,0.3049240663670448
+TEM1_temp_30_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6989058363033348,0.5536298014205165,0.7648869668708995,0.4965365328089344
+TEM1_temp_30_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3855,0.5087381314338939,-5.474125040974796,0.4376139246992759,0.30409331562917985
+TEM1_temp_30_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4696115440628597,0.3286357739831489,0.9129695180321404,0.6154917316437993
+TEM1_temp_30_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3922,0.24246031641661372,-9.439380237893445,0.5707075705005067,0.40556121229501374
+TEM1_temp_30_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.48178271729122213,0.3394131235762401,0.9304962684395989,0.634671893581669
+TEM1_temp_30_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3855,0.24164801849731019,-10.080824852216137,0.5725146921455199,0.41110304776057777
+TEM1_temp_30_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.11880187092651903,-0.28354203216261764,1.262357100643653,0.6630752494031501
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3922,0.08736409957718096,-0.712521376782439,0.23115020132968406,0.14758515456729546
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,939,,,,
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.0955499725090196,-0.30751843034117177,1.3091022662617926,0.7001688004343661
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,active_only,3855,0.07480973247755407,-0.5911076945037361,0.2169453665586007,0.14356375268519675
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,1006,,,,
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_30_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7694415549727555,0.6714415910314082,1.193999473334864,0.8298199911883671
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3892,0.5960279611538563,-0.05739996246417434,0.7894278804131223,0.5860347629114143
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.7739847888622443,0.6705934112000429,1.1975020883099934,0.8298161899484349
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3885,0.6069962301956208,-0.01941943173868954,0.7777888558341056,0.5832890624475295
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.7700626384426467,0.6898097188099357,1.160144098224407,0.8068710022246339
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3892,0.596477114419469,-0.03164273799341344,0.7797537603124736,0.5811999821987573
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.7685340758762874,0.6931022402234472,1.1558646923335234,0.8071272862752115
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3885,0.5981995865971833,-0.0020707182573824756,0.7711421612565479,0.5799001363637057
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.7260678346961866,0.5980026460624355,1.320715999567213,0.9098368780256372
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3892,0.5305380750803219,-0.21790195819781455,0.8472254232627734,0.624923864729848
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.7264815054635175,0.5928484653938397,1.3313375355676018,0.9150066434650406
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3885,0.5356496069165012,-0.17830417319333147,0.8362073303887133,0.6305715794805701
+TEM1_temp_30_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.732975165075309,0.6004237087432496,1.3167329321456347,0.8938953477128301
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3892,0.551273546396702,-0.10241416948774273,0.8060559876523757,0.5926048200489438
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.7313572798164918,0.6050869704186528,1.3111756341325247,0.891534966105322
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3885,0.5494815773567155,-0.09029664091106238,0.8043732131193465,0.5956725384201016
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4783,0.7352659501780878,0.6067320370117497,1.2948546149889786,0.8799227145260008
+TEM1_temp_30_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4768,0.7320748003861046,0.6130197639234263,1.2860935919361731,0.8764459935123189
+TEM1_temp_30_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.626727982268285,0.462665428676154,1.5269338872414755,1.158723628918248
+TEM1_temp_30_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3892,0.3949258216270398,-1.1666331262334162,1.1300183724593176,0.8741617660513885
+TEM1_temp_30_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6219512430500942,0.43947507473250014,1.562095579207526,1.1989266334664452
+TEM1_temp_30_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3885,0.401718492604522,-1.2546372786944673,1.1567076402280199,0.9094262070714123
+TEM1_temp_30_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.6841067261961451,0.567836208503825,1.3693738505392885,0.9547406814760986
+TEM1_temp_30_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3892,0.4725445009535273,-0.2643150637771028,0.8632179672444149,0.6492463180762769
+TEM1_temp_30_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6851080973350674,0.5455440065450758,1.4065528540044305,0.9703118978974457
+TEM1_temp_30_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3885,0.5008242761235452,-0.19781578030047897,0.8431023068337562,0.6458524957510189
+TEM1_temp_30_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4747380432254652,0.3310431606590566,1.7037147798990238,1.2267330956204523
+TEM1_temp_30_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3892,0.2282274374014845,-1.3977174556673169,1.1887535245379877,0.8914523524531052
+TEM1_temp_30_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.4582387610789343,0.30474539907448517,1.739730888669787,1.2568008499321968
+TEM1_temp_30_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,active_only,3885,0.2277811628154597,-1.4521445316622605,1.2063082405905856,0.9094161268826026
+TEM1_temp_30_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.09271363333286066,-0.30187557495508566,2.376744958553916,1.4853709990813104
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,validation,active_only,3892,0.07297998203489799,-0.13987172710518592,0.8196355862164476,0.6068578511864771
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,validation,inactive_only,969,,,,
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,test,all,4861,0.06955113769201772,-0.3137659147481153,2.3914931079942416,1.4972676430763396
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,test,active_only,3885,0.06969205213816115,-0.12388490142628905,0.8166692075539699,0.6066079264484691
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,test,inactive_only,976,,,,
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_30_log10Cata,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7446593863304976,0.5637443528082033,0.6849140327772067,0.5036557265811625
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3873,0.5471140403203992,0.2574723464108237,0.6070615580457804,0.43699729785529434
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.7314773323751738,0.5396230885890573,0.7002162706284092,0.51771355418398
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3904,0.5319628943027148,0.26729928100782174,0.612545636958606,0.4440134625245592
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.7390794383970205,0.5757823178045178,0.6753982278490671,0.49936871292423207
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3873,0.5367206009786808,0.25931360152179705,0.6063084217959913,0.4368291743262049
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.7264720196175667,0.5531479220524811,0.689854213906609,0.5117875965468581
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3904,0.5230317551717191,0.25604071909725745,0.6172338351703313,0.4452108963105125
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.6976060924183187,0.4752966877500139,0.7511426746736702,0.5493095241464048
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3873,0.4962327781017041,0.17394989082425916,0.6402942656981944,0.46111073218326587
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.6879315577590915,0.4663242532704537,0.7539007299081774,0.5545323443960984
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3904,0.48267780719290515,0.18544633227578966,0.6458549518727523,0.4643082305970803
+TEM1_temp_35_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.7132018310682521,0.4772560018925932,0.7497389281109677,0.5393161882916441
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3873,0.5129695190182422,0.20590575007582512,0.6277871783177695,0.449077941557772
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.6872562243429323,0.4564204275934971,0.760863926955491,0.5506466155868708
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3904,0.4854732281276415,0.19574438644312087,0.6417593317314264,0.45856686545241365
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4757,0.7148756768531154,0.48591585816301763,0.7394074886927247,0.5327947709876321
+TEM1_temp_35_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4759,0.6914436112428144,0.46664268113948193,0.7484372771386335,0.5419171787524062
+TEM1_temp_35_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6053999341767505,0.38039080179951135,0.816252381793788,0.6426176253921074
+TEM1_temp_35_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3873,0.3719355169692939,-0.12220825095639065,0.7462994897651655,0.5678407167011519
+TEM1_temp_35_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.5967965774772023,0.3592797707850518,0.8260563015991195,0.648731659687989
+TEM1_temp_35_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3904,0.3777233642785962,-0.10299506443912732,0.7515570040596843,0.5714190381153547
+TEM1_temp_35_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.646607423604539,0.3320042448717495,0.8475247404565489,0.5830301388810984
+TEM1_temp_35_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3873,0.4230347324896755,0.11024956625153326,0.6645237698252993,0.4796067384970042
+TEM1_temp_35_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6353520893444876,0.4121490758555222,0.7912414555710026,0.5831404795521227
+TEM1_temp_35_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3904,0.4248701525354632,0.1428111312892203,0.6625419831687851,0.48006805602737407
+TEM1_temp_35_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4355166327578101,0.23227506092551198,0.9085908474437694,0.7023903915793158
+TEM1_temp_35_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3873,0.2110240740367742,-0.24419630541169712,0.7858160043584211,0.5914907827485772
+TEM1_temp_35_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.43141594898059116,0.22579836465539604,0.9080347577069844,0.7059383743742436
+TEM1_temp_35_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3904,0.22232515633615074,-0.20679733002944567,0.7861262753264195,0.598408269659075
+TEM1_temp_35_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.11107589546584906,-0.2526758724665732,1.1606062092409193,0.8471965014833726
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3873,0.05876758584718298,-0.09859237902532536,0.7384051328758365,0.5387759112128044
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,988,,,,
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.10897775199103882,-0.2774047630771499,1.1663790116718358,0.8509754113689116
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,test,active_only,3904,0.06572535699853414,-0.11827239409350554,0.756743926271584,0.5487308273269056
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,957,,,,
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_35_log10Km_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.8374024526098854,0.6200312507785541,0.7111866276508392,0.4949598948520487
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3845,0.7115804539290348,-2.776656163071677,0.4193091032349887,0.3183423210027469
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8279792922198345,0.624929689577335,0.6853305623896732,0.4716036229485765
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3932,0.7123490429519961,-2.6916621015678888,0.4246040567207886,0.3127216531507603
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.8297594889127728,0.643941148425405,0.6884470380834834,0.4816639375549313
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3845,0.6980084022962431,-2.8732299797810494,0.42463639069272435,0.3191643441762044
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.8149708885157644,0.634064119824683,0.6769338833404386,0.46794761343027824
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3932,0.6924996928690036,-2.7797652067419936,0.42964086182424294,0.31992014675635166
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.773686353232898,0.5331189550873645,0.7883385487503675,0.5296126858390081
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3845,0.6203435367188257,-3.1175246706877724,0.43782310076372316,0.3283943425849448
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.7618295062780251,0.5370757970010298,0.7613751524561552,0.5106669892207312
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3932,0.6192060310609027,-3.4014655569769543,0.4636303111311433,0.33359511346686044
+TEM1_temp_35_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.7631105404771248,0.5250124415852708,0.7951531055611695,0.5244745837639104
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3845,0.6040865139599984,-2.8556252091174175,0.4236702538628863,0.3134247116056623
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.7505110632663089,0.5419181190836916,0.7573825811451358,0.4993559283450954
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3932,0.6069286131652465,-2.9417289594966594,0.4387494111799387,0.3130880298655734
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4768,0.7706296452922008,0.5341377834267127,0.7806992416642606,0.5161132296709806
+TEM1_temp_35_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4759,0.7589025516109578,0.547548539634069,0.7462905468768505,0.4931965508764595
+TEM1_temp_35_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6791723069192234,0.41674561740000426,0.881127280950976,0.6684327054921307
+TEM1_temp_35_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3845,0.5079032349536948,-6.685803376925145,0.5981707909806695,0.4750995760001194
+TEM1_temp_35_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6617089316239737,0.3988516285791829,0.8676300658696682,0.6625626930065347
+TEM1_temp_35_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3932,0.49980894483408206,-6.557792589388513,0.6075340901539962,0.4867600593052706
+TEM1_temp_35_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.7236624724709148,0.4785692507284357,0.8331207697762774,0.5440301180033006
+TEM1_temp_35_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3845,0.5499344178414673,-2.8876848071313264,0.42542802062913787,0.32351314550258403
+TEM1_temp_35_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.708965338630452,0.44119034477123775,0.8365188011406921,0.5339524248357026
+TEM1_temp_35_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3932,0.5595122993470611,-2.9051764342757176,0.4367103628253316,0.330076900376187
+TEM1_temp_35_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4841295638957408,0.2818784186601694,0.9777067909316828,0.6933131379271403
+TEM1_temp_35_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3845,0.28874384309880713,-7.017808954331796,0.6109538688885321,0.45825147645957115
+TEM1_temp_35_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.47479027114777844,0.2891225991408721,0.9434982733322813,0.673585725081412
+TEM1_temp_35_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3932,0.2884658049081426,-6.49881299208165,0.6051589061005744,0.46183223754587066
+TEM1_temp_35_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.08432290648256502,-0.31976604446040713,1.3254340327891179,0.7241081450381451
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3845,0.06764096971107977,-0.3765808802368047,0.253152041502925,0.16588310193783656
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,1016,,,,
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.08572535002311024,-0.29843229214001776,1.2751269057609713,0.6789696039273494
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,active_only,3932,0.0672867929939115,-0.3645462381310316,0.25814712689136815,0.16543612072756103
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,929,,,,
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_35_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.8097057749989494,0.6470447739314102,1.2280132678755875,0.8463167660313853
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3886,0.6677093489119696,0.029092819841700424,0.7972336419601778,0.5795794702947478
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8048476329601321,0.6550283823624745,1.2079043732793155,0.8312382003489014
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3891,0.6664119746425368,0.1624137902577486,0.7451858911909622,0.5629862606280324
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.8089053682192043,0.6652855642949305,1.1958603657072926,0.8366924286366882
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3886,0.665863022839832,0.0882561899925759,0.7725616968142704,0.577252859799014
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.7978906305212737,0.6855835836895102,1.1531703774395854,0.8088586753262239
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3891,0.6486656973351672,0.14918627483013058,0.7510469868837368,0.5660858560009807
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.7648790586676022,0.5740323129334615,1.3490609725893992,0.9338015110140547
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3886,0.6073972726300518,-0.09499222753076397,0.8466468146306262,0.6311875371836659
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.7588680561133718,0.586440508165308,1.3225432020871093,0.9187904209407409
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3891,0.6006561968189871,-0.006269050694073686,0.816783436720381,0.6193757364863879
+TEM1_temp_35_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.7658211254673872,0.5742568745305565,1.3487053268054119,0.9093575671520578
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3886,0.6151859116552187,-0.029739255146979282,0.8210325875381616,0.5975251348973916
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.7583136100597708,0.5931081734910998,1.3118384443519138,0.8903331695098834
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3891,0.6013257692766282,0.06886264777865414,0.7856999739984101,0.5828342627464913
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4772,0.7720032275996014,0.5832949144493811,1.324976565042803,0.8956287298086103
+TEM1_temp_35_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4763,0.7644216794033616,0.604084707706529,1.2835189861181768,0.8733925427392879
+TEM1_temp_35_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6498602618380451,0.4307406731897512,1.5595464993351875,1.2049342155934752
+TEM1_temp_35_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3886,0.46386479439653827,-0.9761544601365448,1.137384234083866,0.9031987708911292
+TEM1_temp_35_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6412616074442509,0.4365501325057395,1.5437199318132513,1.185140519242943
+TEM1_temp_35_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3891,0.44765956842703203,-0.8971331675190286,1.1214986959296267,0.8853377574928865
+TEM1_temp_35_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.7091304399040661,0.536728292700702,1.4068932297846477,0.9921645339477997
+TEM1_temp_35_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3886,0.5287974175413531,-0.18170047411422519,0.8795296110599672,0.6694070274030433
+TEM1_temp_35_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.7105379919354317,0.5353976848646033,1.4017854757950903,0.9720244630634772
+TEM1_temp_35_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3891,0.5450192338932544,-0.0673777836449665,0.8412187498670375,0.6454494940119395
+TEM1_temp_35_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.46710764744827876,0.2833713024570963,1.7498078016690104,1.2962776505194546
+TEM1_temp_35_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3886,0.2621748059800681,-1.1830320210940748,1.195437330257519,0.9236752179022879
+TEM1_temp_35_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.4578904382108056,0.28507571134303245,1.738885143535305,1.2858083872281818
+TEM1_temp_35_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,active_only,3891,0.25126941986746665,-1.0788168297924465,1.1739726426552144,0.9115239634236721
+TEM1_temp_35_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.15582419377706413,-0.32841817328197753,2.3823779173847552,1.513101652980747
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,validation,active_only,3886,0.11337160516551444,-0.23525176964421068,0.899237693254235,0.6539890661467873
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,validation,inactive_only,975,,,,
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,test,all,4861,0.1525771302932979,-0.3357166422452962,2.37682955757477,1.516370851800949
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,test,active_only,3891,0.10012609324942624,-0.24555870806558144,0.9087239319239382,0.6646798709452918
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,test,inactive_only,970,,,,
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_35_log10Cata,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7304753441385493,0.4800673993265907,0.7930342331794886,0.6029610207999629
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3891,0.5558324554907272,0.19504608397378653,0.7565547071316359,0.5569389231239468
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.7310727519448221,0.4796895151531213,0.7930098164897317,0.6052460985672081
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3886,0.558200552106253,0.21290879767454596,0.7505002261529696,0.5570359135801564
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.728644301909469,0.4920445462113041,0.7838468622715298,0.5993537176460475
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3891,0.5485038061041225,0.1857589400708688,0.7609065601429934,0.5648095574921551
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.7272530622603643,0.4895125486176938,0.785488461959757,0.6012763131564689
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3886,0.5475033484158005,0.20967182723182054,0.7520418864128693,0.5620318241623516
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.6699141029448832,0.38965693166259885,0.8592220599887712,0.6533851023452071
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3891,0.48923448536890907,0.10223870064936824,0.7989788238320947,0.5927969438513088
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.6935963847773284,0.4213596205346455,0.836279870037874,0.640664591847449
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3886,0.5188594424097188,0.1568165272171228,0.7767823358125778,0.5800567585737069
+TEM1_temp_40_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.6796320285170612,0.40862306946616755,0.8457667349524864,0.6656508794565709
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3891,0.4990856795041174,0.13499670467068758,0.7842665820583218,0.5999119759910625
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.6912344340786407,0.41841677664701593,0.8384037452787226,0.6640461060735138
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3886,0.5170558325156183,0.16664482828232252,0.7722419073914087,0.5946712062038779
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4766,0.6812046372795345,0.412733386015124,0.8385628000751411,0.6602474767496429
+TEM1_temp_40_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4748,0.6960216803844665,0.4252452275503801,0.8305387540479713,0.657923993778173
+TEM1_temp_40_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6133801297674346,0.35289283979438346,0.8847213608183851,0.7122702706053163
+TEM1_temp_40_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3891,0.41255325024142064,-0.015411867215383346,0.8497202071612822,0.6631828530218049
+TEM1_temp_40_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6172675061458245,0.3572817801522191,0.8813686127645345,0.713275581710997
+TEM1_temp_40_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3886,0.41663016294889743,0.009116568812193915,0.8420726881679361,0.6614738086970697
+TEM1_temp_40_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.6281847653734658,0.3527676098926017,0.8848069634945605,0.6812772436203767
+TEM1_temp_40_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3891,0.45743819189092316,0.09484459612950114,0.8022623350044736,0.6114610238556872
+TEM1_temp_40_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6459581035008187,0.3657151547079479,0.8755671158725652,0.6783596644054648
+TEM1_temp_40_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3886,0.4822063021301163,0.12524741044050025,0.7911902319170425,0.6058755891957923
+TEM1_temp_40_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.43005689996783025,0.1980098693536252,0.984924458445055,0.8007617294596665
+TEM1_temp_40_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3891,0.20806303058937017,-0.17807310153234757,0.9152525529748534,0.727178113523937
+TEM1_temp_40_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.45093686253534393,0.2115393338388668,0.9761966004888506,0.7909191070106762
+TEM1_temp_40_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3886,0.25133747447505156,-0.11295865197906707,0.8924375049985884,0.7061827108014881
+TEM1_temp_40_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.16634504034498532,-0.559520428729193,1.3734534495499413,1.0490107395689305
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3891,0.11421040649915021,-0.45167298321344007,1.0159895151348284,0.7701128098217168
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,970,,,,
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.1630668613549778,-0.5613536587232164,1.3737190386589875,1.0505532945807767
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,test,active_only,3886,0.10477694722046724,-0.4498447777166734,1.018589166225058,0.7715641811242114
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,975,,,,
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_40_log10Km_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.870741314206425,0.6539040847593285,0.6682278091135389,0.480491718363551
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3868,0.7913254310925955,0.4132176435682319,0.47488131392018385,0.35171784303365844
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8639044177916486,0.6539051429377942,0.6614076080920122,0.48259055500436626
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3909,0.7874373650667951,0.4030591757929666,0.48515193000900064,0.36529643633506526
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.8632719062627442,0.664230985181263,0.6581829332049931,0.4728480355407544
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3868,0.7798066176965506,0.39801077669347584,0.4809953920012793,0.35540205694835214
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.8611232159928378,0.672715678612661,0.6431824916567788,0.4704201786367522
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3909,0.7813295069215365,0.4022472661220211,0.4854817497176509,0.36526248574897313
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.8315973031883602,0.5730283173813322,0.7422083655376135,0.5293348983368543
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3868,0.7350596916587763,0.2988913733331027,0.5190858768626088,0.38493836063202064
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.8278614671415337,0.5941837328291604,0.7162033354489761,0.5171841313210663
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3909,0.7387721949834202,0.3542851892292018,0.5045828633723314,0.3843700046367309
+TEM1_temp_40_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.8362886030425825,0.5903608841261614,0.7269876256670884,0.5232286258897426
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3868,0.7436318468861962,0.35011127554302846,0.4997652537791559,0.3764306034549932
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.8261946424328799,0.5851408068581941,0.724139057695631,0.5219136449663366
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3909,0.7381763166737072,0.3363198005161565,0.5115540807123019,0.38286037390480326
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4766,0.8395753205642218,0.5955731666478087,0.7190477892599876,0.5192931959647068
+TEM1_temp_40_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4767,0.8347890407701153,0.59844362797592,0.7067347553159734,0.513012659844798
+TEM1_temp_40_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.7240491059515931,0.473777866510241,0.8239689837728807,0.660902992133078
+TEM1_temp_40_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3868,0.5895913272176931,-0.14501697221911258,0.6633649475762179,0.5377131243310522
+TEM1_temp_40_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6966260002636065,0.435135510999643,0.844974786138615,0.6816442924206993
+TEM1_temp_40_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3909,0.554250924789858,-0.21190320563412435,0.6912674221895181,0.5587287990447352
+TEM1_temp_40_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.7687831501497059,0.5174256338706686,0.7890571018365682,0.5843332338494985
+TEM1_temp_40_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3868,0.6664053213570297,0.21118315811538635,0.5505980193011576,0.4306950921264035
+TEM1_temp_40_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.7580603537339291,0.5003345772590972,0.7947147283795571,0.5892093235439441
+TEM1_temp_40_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3909,0.6551167027883008,0.18509659443698467,0.5668461344435367,0.44234571155912583
+TEM1_temp_40_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.5349912089842367,0.3285871268067848,0.9307244876567087,0.7298944313170789
+TEM1_temp_40_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3868,0.3578471328236307,-0.3279852663849243,0.7144028621200572,0.57792656241962
+TEM1_temp_40_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.4915207474336493,0.2746359638793846,0.9575239002910116,0.7588396933949639
+TEM1_temp_40_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3909,0.3130100369059506,-0.4449981747704541,0.754824124978551,0.6092368821881048
+TEM1_temp_40_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.15893304555429807,-0.4764262738560774,1.380168754149918,0.9035038437547392
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3868,0.10230511721515693,-0.38568771298951265,0.7297586315224462,0.45929358090417305
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,993,,,,
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.17542021191443863,-0.481472745018545,1.3684169545113327,0.8916804315720576
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,active_only,3909,0.14138026606323642,-0.37794414364473083,0.73710257716925,0.46357379465250664
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,952,,,,
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_40_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.8720198579016541,0.6767095189212328,1.1633339963304452,0.8169060073887964
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3895,0.7940357668329697,0.48360727358094013,0.8112508723794949,0.5915658934976767
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8697550664842955,0.6805611510701686,1.164156030437959,0.8251263255056719
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3882,0.7842660200610427,0.5090180893469165,0.8056059371110454,0.5906738677174671
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.8680468724579365,0.6979381167280609,1.1244908447297153,0.8054608335916618
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3895,0.7857504065472526,0.478402484326954,0.8153289735869597,0.6058443163733198
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.8642156695823643,0.7027639808925319,1.1229697151592106,0.811911933897158
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3882,0.7707902498679375,0.4786277175036343,0.8301639726609945,0.6111636581957651
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.8255064799468796,0.5934136538745955,1.3046209734918548,0.9353701947710993
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3895,0.726946018497874,0.3538054147688485,0.9075002970753309,0.6799184043586867
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.822698425367612,0.5939272291407087,1.312560288435387,0.9402872721079154
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3882,0.72185864478254,0.38206075104567394,0.9037801586871734,0.6777699207784192
+TEM1_temp_40_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.8458553206014449,0.6017729495492602,1.2911400107509208,0.9026100046141811
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3895,0.7613235945752231,0.42780540274572865,0.8539589509022052,0.630883294784862
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.8424386148052732,0.6153257360808835,1.277508774587296,0.9010833075160227
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3882,0.753745709348915,0.4433327199249999,0.85780339328925,0.6293981354340269
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4787,0.8487568957328663,0.6093044846746725,1.2713805263278157,0.8892924498431253
+TEM1_temp_40_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4772,0.8473019631442288,0.6289388250735319,1.246563667236903,0.8826755265459527
+TEM1_temp_40_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.7146209107707893,0.47273456588764495,1.4856708821086158,1.1704984013871742
+TEM1_temp_40_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3895,0.5839837969771987,-0.11580708740041357,1.192503538603975,0.9401478533423835
+TEM1_temp_40_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.7190545051145524,0.4896116467557129,1.4715251999093348,1.1508867223958543
+TEM1_temp_40_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3882,0.5779694754577862,-0.03809266543363421,1.1714074282067681,0.9185890731236385
+TEM1_temp_40_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.7684674299304669,0.3625613154354108,1.6335302043713305,1.0293057162572918
+TEM1_temp_40_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3895,0.6631856928808848,0.2657192044607788,0.9673779933256138,0.7601510332287582
+TEM1_temp_40_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.7803797713939625,0.38713168776330853,1.6125044047587909,1.0266428755468537
+TEM1_temp_40_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3882,0.6663827946509937,0.2931621706003241,0.9666067079122639,0.7472191840966639
+TEM1_temp_40_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.5046110928203031,0.2941027401392081,1.7190112108739923,1.3624355022753234
+TEM1_temp_40_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3895,0.33669336182761544,-0.3627019212530711,1.3178487006715318,1.079256981599212
+TEM1_temp_40_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.509884462509299,0.302077682155267,1.7207622469048276,1.3567214043297111
+TEM1_temp_40_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,active_only,3882,0.344603533855729,-0.2954943796983227,1.3086022991345223,1.0685445971292595
+TEM1_temp_40_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.22332882019702735,-0.5056775855259459,2.5105793574485844,1.7987035512037994
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,validation,active_only,3895,0.1706848587617649,-0.5471646257097393,1.4042142701720979,1.0756501817816293
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,validation,inactive_only,966,,,,
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,test,all,4861,0.23080576695687,-0.4851489054007314,2.5101653237817514,1.8074592760827828
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,test,active_only,3882,0.15400093952012228,-0.5536821646930641,1.4330818726482326,1.091395083624063
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,test,inactive_only,979,,,,
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_40_log10Cata,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.7800447589427042,0.4928569904530873,0.6913337790452312,0.5264166793463279
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3871,0.653731645125312,0.32310210965708497,0.6414217632297353,0.4779760197680416
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.7663492588451107,0.48168881868317703,0.7017237525457238,0.536188585038809
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3906,0.6328230315098037,0.3142644116671168,0.6565654515672514,0.4942327769891885
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.7730365289108246,0.4982755686080449,0.6876305769593629,0.5228051519798603
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3871,0.6444340746935634,0.3174181367666673,0.6441091717393965,0.4814750283157439
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.7722887752597312,0.5058196630686141,0.6851941064621745,0.5234237451664222
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3906,0.6379946076388341,0.32450476913435444,0.6516446371446016,0.48832772022348775
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.7135618863134477,0.4050930035043614,0.7487676863571043,0.5736228955106581
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3871,0.5736548168658806,0.23239377706072828,0.6830482051482626,0.5150111190447009
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.7039199304784299,0.4074544490506884,0.7502944933960626,0.5771936814717809
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3906,0.5685552413314399,0.23494427726178146,0.6934996016528149,0.5242072059384262
+TEM1_temp_42_log10Km_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.7353763049198243,0.4253326499989126,0.7359203580450754,0.5598346271489615
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3871,0.6095473887187209,0.27077359318428884,0.665753264284988,0.5005418945316235
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.719779004807925,0.4121762171321457,0.7472991097645685,0.5672339799713725
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3906,0.5838667435205493,0.26046020931677083,0.6818368278074232,0.511107676268612
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4753,0.7431608179951554,0.44114349672482744,0.7225084231990081,0.5518855542263428
+TEM1_temp_42_log10Km_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4753,0.7268534895641483,0.4215875182829132,0.7404637069905723,0.561778773937916
+TEM1_temp_42_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6418042066671655,0.35854277434953374,0.7775107571067712,0.6238258225679428
+TEM1_temp_42_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3871,0.47838479759817243,0.07958500940332003,0.7479523873035021,0.5825375613940198
+TEM1_temp_42_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6179989438208877,0.3449621682791959,0.7888675285454266,0.6300292450764516
+TEM1_temp_42_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3906,0.45352942338220875,0.07252506881622256,0.7635733666281467,0.5919650203166401
+TEM1_temp_42_log10Km_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.6865126749083618,0.38931392636246054,0.7586327089827873,0.590191921415239
+TEM1_temp_42_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3871,0.5468389724504379,0.2090506659154484,0.6933562639164498,0.5304788244653521
+TEM1_temp_42_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.6809804835140386,0.3950470982570835,0.7581090312487917,0.5922572322544634
+TEM1_temp_42_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3906,0.5361664829558956,0.21119778290768132,0.70418009251594,0.5393657849002887
+TEM1_temp_42_log10Km_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4341703210301873,0.18713131628477897,0.8752512743329716,0.7078780645822543
+TEM1_temp_42_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3871,0.25424534888175376,-0.09696041286346846,0.8165402333047312,0.6431502614039946
+TEM1_temp_42_log10Km_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.4443164038378697,0.19678804074096146,0.8735463860662949,0.703308427714944
+TEM1_temp_42_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3906,0.27768415933313856,-0.06902494616994548,0.8197729839164135,0.6421612335273956
+TEM1_temp_42_log10Km_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.1704389542452561,-0.7111628427064303,1.2698962072646087,0.9876036383359538
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3871,0.12555625088608993,-0.5727531423537566,0.9777152559407175,0.7518820112915058
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,990,,,,
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.1840769346116599,-0.6512671570394388,1.2525052639860577,0.9748950205611332
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,test,active_only,3906,0.09812119865280186,-0.5798711919765425,0.996576224542081,0.7612834910641564
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,955,,,,
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_42_log10Km_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.8509929849056187,0.62651373564764,0.634896051252062,0.4565194250134082
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3853,0.7545887936564876,0.17025101247198715,0.4284973319532133,0.32044128305163905
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8373283768050376,0.6067443228216194,0.6378608028338303,0.45012403547310137
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3924,0.7423686589628273,0.1410811721287324,0.42729814681055095,0.31909430549536033
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.847719154644308,0.6305375502958068,0.6314667119798804,0.45676320190415953
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3853,0.7485498612161505,0.13413417590923116,0.43772369406789347,0.32688140607703176
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.827347739280655,0.6190583004002141,0.6277947394066157,0.4492611909349179
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3924,0.7242181299802131,0.09791459730409191,0.4379038621492326,0.3268540562657406
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.7890677880235148,0.5336826767029663,0.7094243377814872,0.5117494336888271
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3853,0.6738576901333794,-0.004794463543983163,0.47153439110487144,0.35813447717812164
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.7754657915640971,0.5121547536352485,0.7104433499415699,0.5022563079923447
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3924,0.6634535252981173,-0.08358081861168443,0.47993851368192986,0.3571719061526319
+TEM1_temp_42_log10Vmax_median,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.7998370402566001,0.5025920658847698,0.7326923598251411,0.5004389131419871
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3853,0.7087786772092558,0.12846907538870722,0.4391533069535638,0.3299306354645225
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.7903279541919983,0.5188084453996972,0.7055818697656706,0.48763522685395666
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3924,0.6955626571045941,0.0909258217579838,0.43959688762167143,0.33170700686908766
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4774,0.8112295054070187,0.5185036154941305,0.7169828891199209,0.4913548825548241
+TEM1_temp_42_log10Vmax_median,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4751,0.8019073944553625,0.5319135456660542,0.6894305439008834,0.4788606036615181
+TEM1_temp_42_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6665869719857062,0.4031261081452472,0.8026137582638951,0.6323250893505726
+TEM1_temp_42_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3853,0.5136487850983984,-0.5822508438915044,0.5917147898237806,0.47592502538488957
+TEM1_temp_42_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6570057452062028,0.39970907576296055,0.7880781804308604,0.6173721128617558
+TEM1_temp_42_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3924,0.5097814939846128,-0.614820146517647,0.5858912706986212,0.47216364057785876
+TEM1_temp_42_log10Vmax_median,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.7327952023244194,0.4470370639607426,0.7725263825800891,0.5591532579176565
+TEM1_temp_42_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3853,0.6174974017093368,-0.04888025448850586,0.4817677354520067,0.3852739500096022
+TEM1_temp_42_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.7259242379525402,0.4677006715226848,0.7421067362977705,0.5439700392680118
+TEM1_temp_42_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3924,0.6154650682721277,-0.09940649171534588,0.48343055511769595,0.3874083869197196
+TEM1_temp_42_log10Vmax_median,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.46254012865049915,0.2571082596261781,0.8954226455563125,0.6979656740589668
+TEM1_temp_42_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3853,0.27623618844879944,-0.8587120240120212,0.6413288998795074,0.5178799744751126
+TEM1_temp_42_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.46528404427747744,0.25682845013744415,0.8768654379015816,0.6798442646128288
+TEM1_temp_42_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,active_only,3924,0.2985743505462112,-0.8638209660268494,0.6294439220054933,0.5080925587113089
+TEM1_temp_42_log10Vmax_median,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.1558147782781581,-0.6119331907674879,1.318981874949298,0.8920244978773045
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,active_only,3853,0.1364702483699139,-0.7939487659436004,0.6300569034043225,0.45292481008400176
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,inactive_only,1008,,,,
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,all,4861,0.16176072117275547,-0.5511679491424131,1.2668285022698362,0.8515330290368341
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,active_only,3924,0.1160812584074196,-0.8138176390718139,0.62094303266707,0.45016302484618437
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,inactive_only,937,,,,
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_42_log10Vmax_median,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,all,4861,0.8615150896340201,0.6503889391545822,1.0990233975314134,0.7871605569590248
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,active_only,3901,0.7877953278104562,0.46303309969926976,0.7638285014090097,0.5754129224557356
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,all,4861,0.8664478820947138,0.6414993920092324,1.1177500150897344,0.782897506642542
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,active_only,3876,0.7988434511430648,0.5075564502416805,0.743491074533191,0.5567218388061765
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (SaProt-650M),plm_saprot,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,all,4861,0.8542932723642135,0.6541282513367226,1.0931302209788283,0.7865737946795993
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,active_only,3901,0.7769263187912651,0.43425079514960474,0.7840325220306594,0.5855283380775662
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,all,4861,0.8577300072831249,0.6570174419883212,1.0932909513261706,0.7849834578345173
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,active_only,3876,0.774977523390343,0.4641723058352768,0.7755505511080858,0.5841678237432042
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (ESMC-600M),plm_esmc,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,all,4861,0.7983290647929866,0.5725474584035819,1.2152295127152348,0.8946113859145617
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,active_only,3901,0.6889049213761635,0.30940655135679074,0.8662302158303883,0.664777875376564
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,all,4861,0.8038510210917018,0.5339504899635923,1.2744293480266962,0.9089877646667841
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,active_only,3876,0.7152270142408087,0.33794033870461293,0.8620770754774109,0.6507971399838609
+TEM1_temp_42_log10Cata,Frozen-PLM ridge (DPLM-2-650M),plm_dplm2,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,all,4861,0.8169075877184084,0.5624317821948364,1.2295246535147617,0.8676718672361196
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,active_only,3901,0.7357494485043273,0.3826354059102829,0.8190170846140905,0.6123202116806629
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,all,4861,0.8224699738343088,0.5468347130640063,1.2566896943326584,0.8698336217483499
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,active_only,3876,0.7469794462445922,0.3972724495047154,0.8225419461111878,0.6064094701844401
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,validation,covered,4782,0.8281074898896802,0.5765741036152665,1.2059847162690993,0.8536236183996347
+TEM1_temp_42_log10Cata,Substitution-identity ridge (no PLM),onehot_identity,test,covered,4773,0.8323944844012224,0.562965906976092,1.227714890816975,0.853114145587945
+TEM1_temp_42_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,all,4861,0.6747385473800103,0.42719464013992203,1.4067531387776913,1.109395010397413
+TEM1_temp_42_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,active_only,3901,0.5330781088872149,-0.17524029936381758,1.1300182025612728,0.8874099697844645
+TEM1_temp_42_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,all,4861,0.6726229257570406,0.4347695553276473,1.4035002977699715,1.1065530717951546
+TEM1_temp_42_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,active_only,3876,0.5255044572324487,-0.1284467593628238,1.1254807452710434,0.8852631696148175
+TEM1_temp_42_log10Cata,Physicochemical-property ridge (no PLM),physicochemical,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,all,4861,0.737167383266738,0.4782204763741641,1.3426347155817284,0.9894602929685105
+TEM1_temp_42_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,active_only,3901,0.6282578933826884,0.2143875055195691,0.9239028198625282,0.7343783602846647
+TEM1_temp_42_log10Cata,Residue-wise property ridge (no PLM),residue_wise,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,all,4861,0.7460618654935705,0.48891998871428133,1.3345786840235963,0.9844800726749546
+TEM1_temp_42_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,active_only,3876,0.6411646323797634,0.24433463656555887,0.92100564242371,0.7144722871931274
+TEM1_temp_42_log10Cata,Residue-wise property ridge (no PLM),residue_wise,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,all,4861,0.4666275988892076,0.25071310532603375,1.6089347236428007,1.270678393555207
+TEM1_temp_42_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,active_only,3901,0.30763703702509926,-0.4482018666463601,1.254401755542872,1.0060158810225832
+TEM1_temp_42_log10Cata,Hamming-distance-to-WT mean,hamming_count,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,all,4861,0.4673428360725896,0.263518308476661,1.6020671435000446,1.262095291958862
+TEM1_temp_42_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,active_only,3876,0.2788535721240914,-0.4013820398940948,1.2542260198235557,0.9984418715499653
+TEM1_temp_42_log10Cata,Hamming-distance-to-WT mean,hamming_count,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,validation,all,4861,0.18255637981608994,-0.7284917446799959,2.443700688133313,1.806816842657425
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,validation,active_only,3901,0.13876446343070767,-0.9201319713051888,1.4444005367521215,1.1393018490743225
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,validation,inactive_only,960,,,,
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,test,all,4861,0.22522008371927515,-0.7226633502679816,2.4501910165772425,1.8264467455946776
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,test,active_only,3876,0.16950716631852417,-0.9246463995160734,1.4698499719655869,1.1606146208292423
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,test,inactive_only,985,,,,
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,validation,covered,0,,,,
+TEM1_temp_42_log10Cata,Additive measured single-mutant effects,additive_singles,test,covered,0,,,,

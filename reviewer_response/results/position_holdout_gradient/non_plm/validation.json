@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "nonplm_methods": [
+    "physicochemical_structure",
+    "shared_substitution_type",
+    "substitution_identity",
+    "residue_properties",
+    "hamming_mean",
+    "additive_singles",
+    "constant_mean",
+    "constant_median"
+  ],
+  "nonplm_heads_and_references": 720,
+  "ridge_heads": 360,
+  "all_models_share_exact_ordered_train_ids_and_labels": true,
+  "all_models_share_exact_evaluation_ids_labels_splits_groups": true,
+  "all_train_heads_unique8000": true,
+  "activity_counts": {
+    "active": 3600,
+    "inactive": 4400
+  },
+  "n_metric_rows_recomputed_from_predictions": 20736,
+  "constant_prediction_groups_with_na_spearman_and_valid_mae": 6498,
+  "paired_difference_rows_verified": 41472,
+  "summary_rows_verified": 1152,
+  "train_only_scaling_features_and_cv": true,
+  "cv_and_alpha_grid_match_plm": true,
+  "position_specific_and_additive_excluded_predictions_are_constant_on_pure_held_positions": true,
+  "evaluation_labels_not_used_for_fitting": true
+}

@@ -1,0 +1,3 @@
+kind,model,n_unique,median_rank,mean_percentile,top_fraction
+single_rank,ESMC-600M,66,3.0,0.7878787878787878,0.6818181818181818
+single_rank,SaProt-650M,66,4.0,0.7974481658692185,0.6666666666666666
