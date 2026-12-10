@@ -78,7 +78,8 @@ target and the test set for another; see
 `data/tem1_temperature/splits/README.md` for the design and column
 descriptions.
 
-PLM checkpoints are not committed. Set the paths for your machine:
+PLM checkpoints are not committed. The code defaults work with the released
+data; copy the template only to override machine-specific locations:
 
 ```bash
 cp .env.example .env
