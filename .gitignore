@@ -17,6 +17,13 @@ data/*
 !data/mini_tem1_temperature/*
 !data/mini_tem1_temperature/README.md
 !data/mini_tem1_temperature/*.npz
+!data/tem1_temperature/
+!data/tem1_temperature/README.md
+!data/tem1_temperature/TEM1_WT.fasta
+!data/tem1_temperature/tem1_wt_model.cif
+!data/tem1_temperature/splits/
+!data/tem1_temperature/splits/**
+data/tem1_temperature/TEM1_temperature_kinetics_long.csv
 models/*
 !models/README.md
 !models/mini_tem1_temperature/
@@ -29,11 +36,14 @@ output/*
 *.npz
 *.npy
 *.csv.gz
+!data/tem1_temperature/KV_g_filtered_30_delete2p_forAI.csv.gz
+!data/tem1_temperature/unique_variants.csv.gz
+!data/tem1_temperature/splits/**/*.csv.gz
 *.joblib
 *.png
 *.html
 
-# Keep the intentionally committed mini fixture weights.
+# Keep the intentionally committed fixtures and publication data.
 !data/mini_tem1_temperature/*.npz
 !models/mini_tem1_temperature/**/*.joblib
 !models/mini_tem1_temperature/*.joblib

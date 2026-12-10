@@ -42,7 +42,7 @@ utils/                       Foldseek structure-to-3Di helpers
 vendor/byprot/               DPLM-2/ByProt runtime source (Apache-2.0)
 vendor/openfold/             Pure-Python OpenFold source required for DPLM-2 PDB tokenization
 analyses/                    Evaluation analyses, aggregate results and validation
-data/                        Assay layout (raw files not committed) and the mini fixture
+data/                        Released assay table, exact per-temperature splits and the mini fixture
 models/                      Checkpoint layout and the committed mini ridge heads
 tests/                       Smoke and fixture tests
 ```
@@ -62,8 +62,23 @@ build with the ESMC architecture, DPLM-2/ByProt and SaProt through the
 
 ## Data and checkpoints
 
-Raw assay tables, wild-type structures and PLM checkpoints are not committed.
-Set the paths for your machine:
+The assay table, wild-type structures and the exact train/validation/test sets
+are released under `data/tem1_temperature/`:
+
+| File | Content |
+| --- | --- |
+| `KV_g_filtered_30_delete2p_forAI.csv.gz` | Raw assay table |
+| `splits/{20,25,30,35,40,42}C/{train,validation,test}.csv.gz` | Train/validation/test rows for the three targets at each temperature |
+| `unique_variants.csv.gz` | Variant IDs and amino-acid / SaProt sequences |
+| `TEM1_WT.fasta`, `tem1_wt_model.cif` | Wild-type sequence and structure |
+
+Every task has 8,000 training, 4,861 validation and 4,861 test variants. The
+split is target-specific, so a variant may be in the training set for one
+target and the test set for another; see
+`data/tem1_temperature/splits/README.md` for the design and column
+descriptions.
+
+PLM checkpoints are not committed. Set the paths for your machine:
 
 ```bash
 cp .env.example .env
@@ -91,6 +106,9 @@ python run.py prepare-assay
 
 # 2. Build the deterministic 1k/2k/4k/8k manifest
 python run.py build-split
+
+# 2b. Or use the released splits directly from data/tem1_temperature/splits/
+#     (regenerate them with: python run.py export-splits)
 
 # 3. Extract frozen embeddings (GPU and local checkpoints required)
 python run.py extract-saprot

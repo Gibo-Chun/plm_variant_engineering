@@ -54,7 +54,7 @@ TEM1_TEMPERATURE_DIR = Path(
     os.environ.get("PLM_TEM1_RAW_DIR", DATA_ROOT / "tem1_temperature")
 )
 TEM1_RAW_CSV = TEM1_TEMPERATURE_DIR / os.environ.get(
-    "PLM_TEM1_RAW_CSV", "KV_g_filtered_30_delete2p_forAI.csv"
+    "PLM_TEM1_RAW_CSV", "KV_g_filtered_30_delete2p_forAI.csv.gz"
 )
 TEM1_LONG_CSV = Path(
     os.environ.get(

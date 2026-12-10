@@ -15,6 +15,7 @@ REPO_ROOT = Path(__file__).resolve().parent
 COMMANDS = {
     "prepare-assay": "scripts/prepare_temperature_assay.py",
     "build-split": "scripts/build_training_manifest.py",
+    "export-splits": "scripts/export_temperature_splits.py",
     "build-heads": "tools/build_full_tem1_temperature_heads.py",
     "extract-saprot": "scripts/extract_conditioned_saprot_embeddings.py",
     "extract-dplm2": "scripts/analysis/extract_conditioned_dplm2_tem1.py",

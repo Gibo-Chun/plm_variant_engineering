@@ -56,7 +56,7 @@ DATA_DIR = Path(
 LONG_CSV = Path(
     os.environ.get("PLM_TEM1_LONG_CSV", ANALYSIS_ROOT.parent / "data" / "tem1_temperature" / "TEM1_temperature_kinetics_long.csv")
 )
-RAW_CSV = DATA_DIR / os.environ.get("PLM_TEM1_RAW_CSV", "KV_g_filtered_30_delete2p_forAI.csv")
+RAW_CSV = DATA_DIR / os.environ.get("PLM_TEM1_RAW_CSV", "KV_g_filtered_30_delete2p_forAI.csv.gz")
 WT_FASTA = DATA_DIR / "TEM1_WT.fasta"
 WT_CIF = DATA_DIR / "tem1_wt_model.cif"
 

@@ -47,16 +47,17 @@ from the repository `.env`, see `.env.example`):
 | `PLM_CONDITIONED_ROOT` | Conditioned-training root: 8k/16k manifests, embedding caches and result tables | `<repo>/output/conditioned_training` |
 | `PLM_TEM1_RAW_DIR` | Raw temperature-resolved assay directory (assay CSV, WT FASTA/CIF) | `<repo>/data/tem1_temperature` |
 | `PLM_TEM1_LONG_CSV` | Long-format assay table used by the full-assay holdout | `<repo>/data/tem1_temperature/TEM1_temperature_kinetics_long.csv` |
-| `PLM_TEM1_RAW_CSV` | Raw assay CSV filename inside `PLM_TEM1_RAW_DIR` | `KV_g_filtered_30_delete2p_forAI.csv` |
+| `PLM_TEM1_RAW_CSV` | Raw assay filename inside `PLM_TEM1_RAW_DIR` | `KV_g_filtered_30_delete2p_forAI.csv.gz` |
 | `PLM_SAPROT_MODEL_DIR` | SaProt-650M checkpoint (embedding extraction only) | `models/SaProt_650M_AF2` |
 | `PLM_FOLDSEEK_BIN` | Foldseek executable (embedding extraction only) | `foldseek` |
 | `PLM_DPLM_STRUCTURES_DIR` | DPLM-2 structure inputs (embedding extraction only) | `data/dplm_structures` |
 
-The large inputs are not distributed with the repository: the raw assay table,
-the long-format assay table, the conditioned manifests, the frozen embedding
-caches (`*.npz`), the fitted heads (`*.joblib`) and the per-configuration
-predictions of the retraining experiment. Their aggregate results are committed
-under `results/`.
+The raw assay table and the exact per-temperature train/validation/test sets
+are distributed under `data/tem1_temperature/`. The long-format assay table,
+the conditioned manifests, the frozen embedding caches (`*.npz`), the fitted
+heads (`*.joblib`) and the per-configuration predictions of the retraining
+experiment are not distributed; they can be regenerated with the repository
+pipeline. The aggregate results are committed under `results/`.
 
 ## Running
 

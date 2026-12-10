@@ -9,6 +9,7 @@ Entry points are also available through `python run.py <command>`.
 | `scripts/prepare_temperature_assay.py` | Melt the raw temperature assay into `TEM1_temperature_kinetics_long.csv`. |
 | `scripts/build_training_manifest.py` | Build the deterministic, model-independent 1k/2k/4k/8k train/validation/test manifest for all temperature and target tasks. |
 | `scripts/prepare_top2_16k_extension.py` | Extend eligible tasks to a 16k training block without changing the holdout sets. |
+| `scripts/export_temperature_splits.py` | Join the deterministic splits back onto the raw assay columns and write the per-temperature publication CSVs under `data/tem1_temperature/splits/`. |
 
 ## Embedding extraction
 
