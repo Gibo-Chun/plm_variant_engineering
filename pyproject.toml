@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "plm-variant-engineering"
 version = "0.1.0"
-description = "Unified protein mutation library training and screening with SaProt, DPLM-2 and ESMC"
+description = "Frozen PLM embeddings for temperature-resolved TEM-1 variant kinetics"
 readme = "README.md"
 requires-python = ">=3.12"
 license = {text = "Apache-2.0"}

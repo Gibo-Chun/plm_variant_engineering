@@ -7,7 +7,7 @@ def test_paths_are_relative_to_repo() -> None:
     from scripts.paths import OUTPUT_ROOT, REPO_ROOT
 
     assert OUTPUT_ROOT.is_absolute()
-    assert REPO_ROOT.name == "plm_variant_engineering"
+    assert (REPO_ROOT / "pyproject.toml").exists()
 
 
 def test_metrics_function() -> None:
@@ -23,7 +23,7 @@ def test_metrics_function() -> None:
 
 
 def test_mutation_parsing() -> None:
-    from scripts.build_conditioned_training_manifest import parse_mutations
+    from scripts.build_training_manifest import parse_mutations
 
-    assert parse_mutations("A10T,G23V") == [("A", 10, "T"), ("G", 23, "V")]
+    assert parse_mutations("A_10_T,G_23_V") == [("A", 10, "T"), ("G", 23, "V")]
     assert parse_mutations("wild-type") == []

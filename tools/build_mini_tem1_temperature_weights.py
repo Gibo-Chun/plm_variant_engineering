@@ -69,11 +69,11 @@ def build_variant_frame() -> pd.DataFrame:
     if structure[0] != wildtype:
         raise ValueError("Mini TEM1 FASTA and CIF chain A do not match")
     source = pd.read_csv(MINI / "TEM1_temperature_mini.csv", low_memory=False)
-    offset, matches = infer_position_offset(source, "tem1", wildtype)
+    offset, matches = infer_position_offset(source, wildtype)
     print(f"Mini TEM1 position offset: {offset:+d} ({matches} source matches)")
     rows = []
     for genotype in source.genotype.unique():
-        mutations = parse_variant(genotype, "tem1")
+        mutations = parse_variant(genotype)
         if mutations is not None:
             mutations = [
                 (source_aa, position + offset, target_aa)
@@ -115,7 +115,7 @@ def main() -> None:
 
     print("Extracting ESMC-600M mini embeddings", flush=True)
     esmc = extract_esmc_embeddings(
-        frame, "600m", EMBEDDINGS["esmc_600m"], batch_size=8
+        frame, EMBEDDINGS["esmc_600m"], batch_size=8
     )
     print(f"Wrote mini PLM embedding caches under {MINI}")
 

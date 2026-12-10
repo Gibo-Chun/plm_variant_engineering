@@ -1,47 +1,48 @@
-# Script Index
+# Script index
 
-## Data Preparation
+Entry points are also available through `python run.py <command>`.
 
-- `scripts/prepare_conditioned_benchmarks.py`：pH、金属离子、温度原始数据转统一 long-table。
-- `scripts/build_conditioned_training_manifest.py`：生成固定、模型无关、活动平衡的训练/验证/测试 manifest。
-- `scripts/prepare_tem1_metal_v2_benchmark.py`：TEM1 金属 v2 的 Km/Vmax 数值区间分层分割。
-- `scripts/prepare_top2_16k_extension.py`：把可扩展任务补到 16k。
+## Data preparation
 
-## Embedding Extraction
+| Script | Function |
+| --- | --- |
+| `scripts/prepare_temperature_assay.py` | Melt the raw temperature assay into `TEM1_temperature_kinetics_long.csv`. |
+| `scripts/build_training_manifest.py` | Build the deterministic, model-independent 1k/2k/4k/8k train/validation/test manifest for all temperature and target tasks. |
+| `scripts/prepare_top2_16k_extension.py` | Extend eligible tasks to a 16k training block without changing the holdout sets. |
 
-- `scripts/extract_conditioned_saprot_embeddings.py`：SaProt-650M。
-- `scripts/analysis/extract_conditioned_dplm2.py`：DPLM-2-650M（EYFP）。
-- `scripts/analysis/extract_conditioned_dplm2_tem1.py`：DPLM-2-650M（TEM1）。
-- `scripts/tools/extract_conditioned_esmc600.py`：ESMC-600M。
-- `scripts/extract_top2_16k_embeddings.py`：top2 16k 增量嵌入。
-- `scripts/extract_tem1_metal_v2_embeddings.py`：TEM1 metal v2 嵌入复用与增量。
+## Embedding extraction
 
-## Training And Evaluation
+| Script | Function |
+| --- | --- |
+| `scripts/extract_conditioned_saprot_embeddings.py` | Extract the shared SaProt-650M cache for every manifest variant. |
+| `scripts/analysis/extract_conditioned_dplm2_tem1.py` | Extract the shared DPLM-2-650M cache. |
+| `scripts/tools/extract_conditioned_esmc600.py` | Extract the shared ESMC-600M cache. |
+| `scripts/extract_top2_16k_embeddings.py` | Extract the incremental SaProt-650M / ESMC-600M embeddings required by the 16k extension. |
 
-- `scripts/saprot_temperature_benchmark.py`：原始 SaProt benchmark 与通用评估函数。
-- `scripts/analysis/dplm2_temperature_benchmark.py`：DPLM-2 公平 benchmark。
-- `scripts/tools/esmc_temperature_benchmark.py`：ESMC-600M/6B 公平 benchmark。
-- `scripts/fit_conditioned_embeddings.py`：conditioned manifest 多规模 RidgeCV 训练。
-- `scripts/fit_tem1_metal_v2_embeddings.py`：TEM1 metal v2 多规模训练。
-- `scripts/generate_all_task_validation_diagnostics.py`：验证集预测图与指标。
-- `scripts/generate_tem1_temperature_publication_metrics.py`：TEM1 温度发表级指标。
+## Model fitting and evaluation
 
-## Candidate Generation And Screening
+| Script | Function |
+| --- | --- |
+| `scripts/saprot_temperature_benchmark.py` | SaProt-650M embedding and ridge-regression utilities shared by the pipeline; also runs a single-temperature benchmark. |
+| `scripts/analysis/dplm2_temperature_benchmark.py` | DPLM-2-650M benchmark on the same splits and heads. |
+| `scripts/tools/esmc_temperature_benchmark.py` | ESMC-600M benchmark on the same splits and heads. |
+| `scripts/fit_conditioned_embeddings.py` | Fit RidgeCV heads at every training size for one embedding cache. |
+| `scripts/compile_conditioned_results.py` | Merge the three model result tables into complete and 8k summary tables. |
+| `scripts/evaluate_top2_16k_gain.py` | Refit the top-2 models at 16k and select the training size on validation only. |
+| `scripts/generate_all_task_validation_diagnostics.py` | Training-distribution and validation-prediction diagnostics for every task. |
+| `scripts/generate_tem1_temperature_publication_metrics.py` | Publication metrics (Spearman, Pearson, R², RMSE, MAE) and figures for the validation and test splits. |
 
-- `scripts/prepare_steering_saturation_scan.py`：单点饱和扫描。
-- `scripts/prepare_multimodel_high_activity_candidates.py`：多模型高活性候选构建。
-- `scripts/crossvalidate_multimodel_high_activity_candidates.py`：多模型交叉验证。
-- `scripts/generate_top2_steering_candidates.py`：top2 模型 steering。
-- `scripts/generate_single_condition_candidates.py`：单条件候选。
-- `scripts/generate_saprot_screened_strict_proposals.py`：严格 WT 参照筛选。
-- `scripts/select_strict_conditioned_candidates.py`：严格 conditioned 候选。
-- `scripts/score_metal_noion_inactive_rescue.py`、`scripts/score_tem1_metal_full_scan_combinatorial_v5.py`：金属离子任务评分。
-- `scripts/export_readable_condition_candidate_csvs.py`、`scripts/export_candidate_task_csvs.py`：可读 CSV 导出。
+## Reproducibility fixture
 
-## Interpretability
+| Script | Function |
+| --- | --- |
+| `scripts/evaluate_mini_tem1_temperature.py` | GPU-free evaluation of the committed mini fixture and ridge heads. |
+| `tools/make_mini_tem1_temperature_data.py` | Regenerate the mini assay slice and manifest. |
+| `tools/build_mini_tem1_temperature_weights.py` | Regenerate the mini PLM embedding caches. |
+| `tools/build_full_tem1_temperature_heads.py` | Train and commit the full-data ridge heads evaluated on the mini fixture. |
 
-- `scripts/prepare_combined_sae_interpretability.py`：combined SAE 分析集。
-- `scripts/extract_combined_sae_interpretability.py`：ESMC-6B combined SAE 特征提取。
-- `scripts/analyze_combined_sae_interpretability.py`：combined SAE 位点/特征/机制分析。
-- `scripts/generate_tem1_metal_specific_sae_candidates_v3.py`、`scripts/generate_tem1_metal_full_specific_sae_candidates_v3.py`：TEM1 金属机制候选。
-- `scripts/analyze_metal_sae_residue_features.py`：残基级 SAE 分析。
+## Analyses
+
+The reviewer-requested analyses live in `analyses/`; see `analyses/README.md`
+for the analysis-to-script map, the committed results and the validation
+report.

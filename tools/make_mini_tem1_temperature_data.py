@@ -11,17 +11,18 @@ from __future__ import annotations
 
 import hashlib
 import shutil
+import sys
 from pathlib import Path
 
 import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from paths import TEM1_RAW_CSV, TEM1_TEMPERATURE_DIR  # noqa: E402
+
 OUT = ROOT / "data" / "mini_tem1_temperature"
-SOURCE = Path(
-    "/home/admin1/github/PLM/test_data/temperature_TEM1_v2/"
-    "KV_g_filtered_30_delete2p_forAI.csv"
-)
+SOURCE = TEM1_RAW_CSV
 
 ACTIVE_GENOTYPES = [
     "S_57_G",
@@ -119,18 +120,8 @@ def build() -> None:
     manifest = pd.DataFrame(manifest_rows)
     manifest.to_csv(OUT / "TEM1_temperature_manifest_mini.csv", index=False)
 
-    shutil.copy2(
-        ROOT / "test_data" / "temperature_TEM1_v2" / "TEM1_WT.fasta"
-        if (ROOT / "test_data" / "temperature_TEM1_v2" / "TEM1_WT.fasta").exists()
-        else Path("/home/admin1/github/PLM/test_data/temperature_TEM1_v2/TEM1_WT.fasta"),
-        OUT / "TEM1_WT.fasta",
-    )
-    shutil.copy2(
-        ROOT / "test_data" / "temperature_TEM1_v2" / "tem1_wt_model.cif"
-        if (ROOT / "test_data" / "temperature_TEM1_v2" / "tem1_wt_model.cif").exists()
-        else Path("/home/admin1/github/PLM/test_data/temperature_TEM1_v2/tem1_wt_model.cif"),
-        OUT / "tem1_wt_model.cif",
-    )
+    shutil.copy2(TEM1_TEMPERATURE_DIR / "TEM1_WT.fasta", OUT / "TEM1_WT.fasta")
+    shutil.copy2(TEM1_TEMPERATURE_DIR / "tem1_wt_model.cif", OUT / "tem1_wt_model.cif")
 
     print(f"Wrote mini fixture: {OUT}")
     print(f"source_rows={len(selected)} long_rows={len(long_frame)} manifest_rows={len(manifest)}")

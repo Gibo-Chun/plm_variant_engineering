@@ -1,35 +1,53 @@
-**English** | [中文（简体）](README.zh-CN.md)
-
----
-
 # PLM Variant Engineering
 
-A unified codebase for protein mutation library modeling: extract frozen embeddings with SaProt-650M, DPLM-2-650M and ESMC-600M/6B, train regression heads, evaluate with Spearman / Pearson / RMSE / MAE / R², and run single-point saturation scans, multi-point combinations, strict filtering, steering, and combined SAE interpretability analyses.
+Frozen protein language model embeddings for temperature-resolved enzyme
+kinetics: a reproducible pipeline for predicting TEM-1 β-lactamase variant
+function across temperatures and kinetic targets.
 
-This repository consolidates the training and screening scripts previously scattered across `SaProt/`, `dplm/` and `esm/` into an uploadable package. All scripts resolve paths from `scripts/paths.py` and no longer depend on hard-coded machine-specific directories.
+## Overview
 
-## Layout
+This repository trains and evaluates ridge regression heads on frozen
+embeddings from three protein language models — SaProt-650M, DPLM-2-650M and
+ESMC-600M — for the TEM-1 temperature-resolved kinetics assay. Each variant is
+measured at six temperatures (20, 25, 30, 35, 40 and 42 °C) for three targets:
+`log10Km`, `log10Vmax` and `log10Cata = log10(Vmax/Km)`.
+
+All heads share one deterministic, model-independent train/validation/test
+split: 8,000 training variants (20 % inactive) plus 4,861 validation and
+4,861 test variants per task. Eligible tasks are extended to a
+16k training block without touching the holdout sets. No language model is
+fine-tuned; the pipeline measures how much signal the frozen representations
+carry for temperature-dependent kinetics.
+
+## Features
+
+- One deterministic, model-independent split shared by every model and target.
+- Frozen-embedding ridge heads for SaProt-650M, DPLM-2-650M and ESMC-600M.
+- An optional 16k training extension for tasks with enough unused variants.
+- Evaluation analyses with committed metrics, vector plots and per-variant
+  predictions, independently re-validated from the saved outputs.
+- A GPU-free mini fixture with real embeddings and trained heads for smoke
+  tests.
+
+## Contents
 
 ```text
-scripts/                        Training, evaluation, candidate screening, report scripts
-scripts/paths.py                Shared path configuration for all scripts
-scripts/analysis/               DPLM-2 embedding extraction and benchmark wrappers
-scripts/tools/                  ESMC embedding extraction and benchmark wrappers
-src/plm_variant_engineering/    Installable Python package with unified entry points
-utils/                          Common utilities (SaProt foldseek, etc.)
-vendor/byprot/                  DPLM-2/ByProt runtime source (Apache-2.0)
-vendor/openfold/                Pure-Python openfold source required for DPLM-2 PDB tokenization
-data/                           Data directory (raw large files are not committed)
-models/                         PLM checkpoint directory (weights are not committed)
-output/                         Output directory (generated files are not committed)
-tools/                          Migration / repair scripts
-tests/                          Smoke tests
-reviewer_response/               Reviewer-response analyses, aggregate results and validation
+scripts/                     Data preparation, embedding extraction, head fitting, evaluation
+scripts/paths.py             Central path configuration (PLM_* environment variables)
+scripts/analysis/            DPLM-2 embedding extraction and benchmark
+scripts/tools/               ESMC-600M embedding extraction and benchmark
+tools/                       Reproducibility fixture and full-data head builders
+src/plm_variant_engineering/ Installable package with the shared path configuration
+utils/                       Foldseek structure-to-3Di helpers
+vendor/byprot/               DPLM-2/ByProt runtime source (Apache-2.0)
+vendor/openfold/             Pure-Python OpenFold source required for DPLM-2 PDB tokenization
+analyses/                    Evaluation analyses, aggregate results and validation
+data/                        Assay layout (raw files not committed) and the mini fixture
+models/                      Checkpoint layout and the committed mini ridge heads
+tests/                       Smoke and fixture tests
 ```
 
-## One Environment
-
-The goal is to run all three model families with a single conda environment. The environment file is based on Python 3.12, PyTorch 2.6, Biohub transformers (including the ESMC architecture), DPLM-2/ByProt, and SaProt via the `transformers.EsmModel` path.
+## Installation
 
 ```bash
 conda env create -f environment.yml
@@ -37,85 +55,98 @@ conda activate plm_variant_engineering
 pip install -e . --no-deps
 ```
 
-If you already have an environment such as `esmc`, you can also install `requirements.txt` into the same Python 3.12 environment. The DPLM-2 `byprot` and openfold pure-Python code lives under `vendor/`, and `scripts/paths.py` adds them to `sys.path` on import.
+The environment provides Python 3.12, PyTorch 2.6, the Biohub `transformers`
+build with the ESMC architecture, DPLM-2/ByProt and SaProt through the
+`transformers.EsmModel` path. DPLM-2 and OpenFold runtime code is vendored under
+`vendor/` and added to `sys.path` by `scripts/paths.py`.
 
-## Paths
+## Data and checkpoints
 
-Copy `.env.example` to `.env` and fill in machine-specific paths:
+Raw assay tables, wild-type structures and PLM checkpoints are not committed.
+Set the paths for your machine:
 
 ```bash
 cp .env.example .env
 ```
 
-Key variables:
+The main variables are `PLM_TEM1_RAW_DIR` (raw assay, WT FASTA and CIF),
+`PLM_CONDITIONED_ROOT` (manifests, embedding caches, fitted heads) and
+`PLM_SAPROT_MODEL_DIR` / `PLM_ESMC600_SNAPSHOT` (model checkpoints). See
+`data/README.md`, `models/README.md` and `.env.example` for the full list.
 
-- `PLM_ROOT`: raw data root, expected to contain `test_data/EYFP_TMP`, `test_data/TEM1_metal_v2`, etc.
-- `PLM_DATA_ROOT`: this repository's data directory, defaults to `data/`.
-- `PLM_OUTPUT_ROOT`: results directory, defaults to `output/`.
-- `PLM_MODEL_ROOT`: local model directory, defaults to `models/`.
-- `PLM_FOLDSEEK_BIN`: Foldseek executable.
-- `PLM_HF_HUB_ROOT`: Hugging Face hub cache.
-- `PLM_SAPROT_MODEL_DIR`: SaProt_650M_AF2 checkpoint directory.
-- `PLM_DPLM_STRUCTURES_DIR`: wild-type PDB files used by DPLM-2.
-- `PLM_INTEGRATED_DATA_ROOT`: raw wet-lab pH/metal data directory.
-
-## Quick Start
-
-```bash
-# 1. Build a unified long-table from the raw experiment tables
-python run.py prepare-data
-
-# 2. Build a model-agnostic, activity/range-balanced train-val-test manifest
-python run.py build-manifest
-
-# 3. Extract embeddings for each model family (requires GPU and local checkpoints)
-python run.py extract-saprot
-python run.py extract-dplm2
-python run.py extract-esmc600
-
-# 4. Train RidgeCV heads and report metrics at each training size
-python scripts/fit_conditioned_embeddings.py \
-  --model SaProt-650M \
-  --embeddings output/conditioned_training/saprot_650m_embeddings.npz \
-  --output output/conditioned_training/results/saprot_650m.csv
-
-# 5. Validation diagnostics: observed vs predicted plots and metrics
-python run.py diagnostics
-```
-
-## Mini TEM1 Temperature Fixture
-
-`data/mini_tem1_temperature/` contains a small, tracked TEM1 temperature fixture with only seven genotypes across 20–42 °C and all three kinetic targets. It includes train/validation/test manifests, real PLM embeddings for the mini variants, committed Ridge heads, and a GPU-free evaluator:
+`data/mini_tem1_temperature/` and `models/mini_tem1_temperature/` contain a
+small tracked fixture with seven genotypes, real PLM embeddings and trained
+ridge heads, so the repository can be tested without the base checkpoints:
 
 ```bash
 python -m pytest tests -q
 python scripts/evaluate_mini_tem1_temperature.py
 ```
 
-The vendored OpenFold code is limited to parsing user-submitted PDB/CIF files into DPLM-2 structure tokens. No AlphaFold/ESMFold structure-prediction stack or structure-prediction decoder is shipped with this repository.
+## Quick start
 
-Candidate screening and SAE analysis scripts remain under `scripts/`; see `docs/scripts_index.md` for the entry points. Most candidate scripts read `output/conditioned_training/candidates/` and `output/conditioned_training/top2_16k/`, so they can reuse previously generated results or be re-run after preparing a manifest and embeddings.
+```bash
+# 1. Melt the raw assay into a long table
+python run.py prepare-assay
 
-## Reviewer Response
+# 2. Build the deterministic 1k/2k/4k/8k manifest
+python run.py build-split
 
-`reviewer_response/` contains the analyses produced while answering the reviewers of the TEM-1 temperature manuscript: non-PLM baselines, substitution-novelty and distance-stratified holdouts, the fixed-8k position-held-out retraining experiment with matched non-PLM heads, the variant-novelty audit, coverage and training-size analyses, and the test-set observed-versus-predicted comparison. Aggregate tables, figure PDFs, per-variant predictions and the validation report are committed under `reviewer_response/results/`; raw assay tables, manifests and embedding caches are referenced through `PLM_*` variables. See `reviewer_response/README.md` for the comment-by-comment map and the data requirements.
+# 3. Extract frozen embeddings (GPU and local checkpoints required)
+python run.py extract-saprot
+python run.py extract-dplm2
+python run.py extract-esmc600
 
-## Data And Models
+# 4. Fit RidgeCV heads at every training size
+python scripts/fit_conditioned_embeddings.py \
+  --model SaProt-650M \
+  --embeddings output/conditioned_training/saprot_650m_embeddings.npz \
+  --output output/conditioned_training/results/saprot_650m.csv
 
-- Raw TSV/CSV/CIF/FASTA files are not committed to GitHub; place them according to the directory structure in `data/README.md`.
-- TEM1 temperature Ridge heads trained on the full dataset and the mini embeddings are committed; full base PLM checkpoints are not, and can be re-downloaded per `models/README.md` to re-extract embeddings and retrain.
-- All `.npz`, `.csv.gz`, `.joblib`, HTML and images under `output/` are excluded via `.gitignore`.
+# 5. Merge results and generate validation diagnostics
+python scripts/compile_conditioned_results.py
+python run.py diagnostics
+
+# 6. Optional 16k extension for eligible tasks
+python scripts/prepare_top2_16k_extension.py
+python scripts/extract_top2_16k_embeddings.py --model saprot
+python scripts/evaluate_top2_16k_gain.py
+```
+
+`docs/scripts_index.md` lists every entry point.
+
+## Analyses
+
+`analyses/` contains the evaluation analyses accompanying the manuscript:
+non-PLM baselines, substitution-novelty and distance-stratified holdouts, the
+fixed-8k position-held-out retraining experiment with matched non-PLM heads,
+the variant-novelty audit, position coverage, training-size scaling and the
+test-set observed-versus-predicted comparison. Scripts are named by analysis
+content, and aggregate metrics, vector plots, per-variant predictions and an
+independent validation report are committed under `analyses/results/`. See
+`analyses/README.md`.
 
 ## Reproducibility
 
-Heads are trained with fixed random seeds and a unified protocol:
+- Heads are `StandardScaler + RidgeCV`; every model shares the same manifest.
+- Training sizes are 1k, 2k, 4k and 8k, extended to 16k only where the fixed
+  holdouts leave enough unused variants.
+- Validation and test splits are sequence-disjoint and stratified by activity;
+  the training block contains 20 % inactive variants.
+- Reported metrics are Spearman ρ, Pearson r, predictive R², RMSE and MAE.
+  Constant predictions on held positions are reported as `NA`, never as zero.
 
-- 20 % target fraction of inactive variants
-- Training sizes 1k / 2k / 4k / 8k (extended to 16k for some tasks)
-- Validation and test splits stratified by activity class; metal tasks additionally stratified by joint Km/Vmax quintiles
-- Regression heads are `StandardScaler + RidgeCV`; metrics include Spearman, Pearson, RMSE, MAE and R²
-- All three models share the same train/validation/test split from one manifest for a fair comparison
+## Citation
 
-## Licenses
+If you use this code, please cite the TEM-1 temperature-kinetics manuscript
+(citation to be added upon publication) and the underlying models:
 
-This repository integrates existing scripts from SaProt (MIT), DPLM (Apache-2.0) and Biohub ESM (MIT). The license of each vendored component is preserved in the corresponding `vendor/` directory.
+- SaProt: https://github.com/westlake-repl/SaProt
+- DPLM-2: https://github.com/bytedance/DPLM
+- ESMC: https://github.com/Biohub/ESMC
+
+## License
+
+This repository is released under the Apache License 2.0. It integrates code
+from SaProt (MIT), DPLM (Apache-2.0) and Biohub ESM (MIT); the license of each
+vendored component is preserved under `vendor/`.

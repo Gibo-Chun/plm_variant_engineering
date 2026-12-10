@@ -12,20 +12,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from paths import (
-    REPO_ROOT,
     SCRIPTS_ROOT,
-    OUTPUT_ROOT,
-    DATA_ROOT,
-    MODEL_ROOT,
-    HF_HUB_ROOT,
-    FOLDSEEK_BIN,
-    PLM_ROOT,
-    INTEGRATED_DATA_ROOT,
-    SAPROT_MODEL_DIR,
-    ESMC600_SNAPSHOT,
-    ESMC6B_SNAPSHOT,
-    ESMC6B_SAE_SNAPSHOT,
-    DPLM_STRUCTURES_DIR,
+    CONDITIONED_ROOT,
 )
 sys.path.insert(0, str(SCRIPTS_ROOT))
 
@@ -50,10 +38,9 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 
-ROOT = Path(REPO_ROOT)
-BASE = ROOT / "output/conditioned_training"
+BASE = CONDITIONED_ROOT
 TOP2 = BASE / "top2_16k"
-OUT = BASE / "manuscript_methods/figures/TEM1_temperature"
+OUT = BASE / "publication_metrics"
 MODELS = ("SaProt-650M", "ESMC-600M")
 MODEL_SHORT = {"SaProt-650M": "SaProt", "ESMC-600M": "ESMC"}
 MODEL_CACHE = {
@@ -409,7 +396,7 @@ def write_figure_index(paths):
                 "pdf": str(pdf),
             }
         )
-    pd.DataFrame(rows).to_csv(OUT / "TEM1_temperature_publication_figure_index.csv", index=False)
+    pd.DataFrame(rows).to_csv(OUT / "TEM1_temperature_publication_plot_index.csv", index=False)
 
 
 def main():

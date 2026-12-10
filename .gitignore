@@ -32,7 +32,6 @@ output/*
 *.joblib
 *.png
 *.html
-/results/
 
 # Keep the intentionally committed mini fixture weights.
 !data/mini_tem1_temperature/*.npz

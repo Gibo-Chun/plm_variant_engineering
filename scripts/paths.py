@@ -1,9 +1,9 @@
-"""Central path configuration for the PLM variant engineering workflow.
+"""Central path configuration.
 
-Model weights, raw assay files and generated outputs are kept outside git.
-Copy ``.env.example`` to ``.env`` and adjust the values when running on a new
-machine. All workflow scripts import this module so that the old hard-coded
-``/home/admin1`` paths are not required after migration.
+Model weights, assay tables and generated outputs live outside version
+control. Copy ``.env.example`` to ``.env`` and set the ``PLM_*`` variables for
+your machine; every pipeline script imports this module instead of hard-coding
+paths.
 """
 
 from __future__ import annotations
@@ -48,20 +48,28 @@ HF_HUB_ROOT = Path(
 )
 FOLDSEEK_BIN = Path(os.environ.get("PLM_FOLDSEEK_BIN", "foldseek"))
 
-# Legacy variable used by migrated scripts for raw data that was previously
-# hosted in /home/admin1/github/PLM.
-PLM_ROOT = Path(os.environ.get("PLM_ROOT", DATA_ROOT))
-INTEGRATED_DATA_ROOT = Path(
+# Temperature-resolved TEM-1 kinetics: raw assay table and the long-format
+# table consumed by the training pipeline.
+TEM1_TEMPERATURE_DIR = Path(
+    os.environ.get("PLM_TEM1_RAW_DIR", DATA_ROOT / "tem1_temperature")
+)
+TEM1_RAW_CSV = TEM1_TEMPERATURE_DIR / os.environ.get(
+    "PLM_TEM1_RAW_CSV", "KV_g_filtered_30_delete2p_forAI.csv"
+)
+TEM1_LONG_CSV = Path(
     os.environ.get(
-        "PLM_INTEGRATED_DATA_ROOT",
-        DATA_ROOT / "raw" / "integrated_wetlab_sae",
+        "PLM_TEM1_LONG_CSV",
+        TEM1_TEMPERATURE_DIR / "TEM1_temperature_kinetics_long.csv",
     )
 )
+
+# Conditioned-training workspace: manifests, embedding caches, fitted heads.
+CONDITIONED_ROOT = Path(
+    os.environ.get("PLM_CONDITIONED_ROOT", OUTPUT_ROOT / "conditioned_training")
+)
+
 DPLM_STRUCTURES_DIR = Path(
-    os.environ.get(
-        "PLM_DPLM_STRUCTURES_DIR",
-        PLM_ROOT / "dplm/results/temperature_benchmark/structures",
-    )
+    os.environ.get("PLM_DPLM_STRUCTURES_DIR", DATA_ROOT / "dplm_structures")
 )
 
 SAPROT_MODEL_DIR = Path(
@@ -83,22 +91,5 @@ ESMC600_SNAPSHOT = Path(
     os.environ.get(
         "PLM_ESMC600_SNAPSHOT",
         str(_latest_snapshot("Biohub/ESMC-600M", HF_HUB_ROOT / "models--Biohub--ESMC-600M")),
-    )
-)
-ESMC6B_SNAPSHOT = Path(
-    os.environ.get(
-        "PLM_ESMC6B_SNAPSHOT",
-        str(_latest_snapshot("Biohub/ESMC-6B", HF_HUB_ROOT / "models--Biohub--ESMC-6B")),
-    )
-)
-ESMC6B_SAE_SNAPSHOT = Path(
-    os.environ.get(
-        "PLM_ESMC6B_SAE_SNAPSHOT",
-        str(
-            _latest_snapshot(
-                "Biohub/ESMC-6B-sae-k64-codebook16384",
-                HF_HUB_ROOT / "models--Biohub--ESMC-6B-sae-k64-codebook16384",
-            )
-        ),
     )
 )

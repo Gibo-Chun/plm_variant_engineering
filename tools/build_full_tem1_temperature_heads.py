@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 import joblib
@@ -24,9 +25,12 @@ from sklearn.preprocessing import StandardScaler
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from paths import CONDITIONED_ROOT  # noqa: E402
+
 MINI = ROOT / "data" / "mini_tem1_temperature"
 MODEL_DIR = ROOT / "models" / "mini_tem1_temperature"
-ORIGINAL_OUTPUT = Path("/home/admin1/github/PLM/SaProt/output/conditioned_training")
+ORIGINAL_OUTPUT = CONDITIONED_ROOT
 
 MANIFEST_16K = ORIGINAL_OUTPUT / "top2_16k" / "conditioned_training_manifest_16k.csv.gz"
 MANIFEST_8K = ORIGINAL_OUTPUT / "conditioned_training_manifest.csv.gz"

@@ -1,8 +1,9 @@
-"""Fit SaProt embedding regressors for EYFP and TEM1 mutation datasets.
+"""Shared SaProt-650M utilities for TEM-1 temperature-resolved kinetics.
 
-The script converts a wild-type AlphaFold structure to SaProt AA+3Di tokens,
-applies each listed substitution to that wild-type sequence, extracts frozen
-SaProt-650M embeddings, and fits a separate ridge regressor for each assay.
+The module converts the wild-type structure to SaProt AA+3Di tokens, applies
+each genotype to the wild-type sequence, extracts frozen SaProt-650M
+embeddings, and fits ridge regressors for one temperature of the assay. The
+embedding extraction and metric helpers are reused by the pipeline scripts.
 """
 
 import sys
@@ -10,28 +11,17 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from paths import (
-    REPO_ROOT,
     SCRIPTS_ROOT,
-    OUTPUT_ROOT,
-    DATA_ROOT,
-    MODEL_ROOT,
-    HF_HUB_ROOT,
     FOLDSEEK_BIN,
-    PLM_ROOT,
-    INTEGRATED_DATA_ROOT,
     SAPROT_MODEL_DIR,
-    ESMC600_SNAPSHOT,
-    ESMC6B_SNAPSHOT,
-    ESMC6B_SAE_SNAPSHOT,
-    DPLM_STRUCTURES_DIR,
+    TEM1_RAW_CSV,
+    TEM1_TEMPERATURE_DIR,
 )
 sys.path.insert(0, str(SCRIPTS_ROOT))
 
 import argparse
 import json
 import re
-import sys
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -44,12 +34,10 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from transformers import EsmModel, EsmTokenizer
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from utils.foldseek_util import get_struc_seq
 
 
 AA = set("ACDEFGHIKLMNPQRSTVWY")
-EYFP_MUTATION = re.compile(r"^([A-Z])(\d+)([A-Z])$")
 TEM1_MUTATION = re.compile(r"^([A-Z])_(\d+)_([A-Z])$")
 
 
@@ -59,14 +47,12 @@ def read_fasta(path):
     )
 
 
-def parse_variant(genotype, protein):
+def parse_variant(genotype):
     if genotype == "wild-type":
         return []
-    delimiter = ","
-    pattern = EYFP_MUTATION if protein == "eyfp" else TEM1_MUTATION
     mutations = []
-    for item in genotype.split(delimiter):
-        match = pattern.fullmatch(item)
+    for item in genotype.split(","):
+        match = TEM1_MUTATION.fullmatch(item)
         if match is None:
             return None
         source, position, target = match.groups()
@@ -87,13 +73,13 @@ def apply_mutations(wildtype, combined_sequence, mutations):
     return " ".join(tokens)
 
 
-def infer_position_offset(frame, protein, wildtype):
+def infer_position_offset(frame, wildtype):
     """Infer a constant library-to-FASTA residue-number offset from source AAs."""
     best_offset, best_matches = 0, -1
     for offset in range(-30, 31):
         matches = 0
         for genotype in frame["genotype"]:
-            mutations = parse_variant(genotype, protein)
+            mutations = parse_variant(genotype)
             if mutations is None:
                 continue
             for source, position, _ in mutations:
@@ -104,49 +90,48 @@ def infer_position_offset(frame, protein, wildtype):
     return best_offset, best_matches
 
 
-def load_dataset(args, protein, wildtype, combined_sequence):
-    if protein == "eyfp":
-        frame = pd.read_csv(args.eyfp_table, sep="\t")
-        frame = frame[(frame["temperature"] == 45) & frame["adj_melting_temperature"].notna()].copy()
-        frame["target"] = frame["adj_melting_temperature"]
-        # The assay records nonfunctional EYFP variants at the -2 fitness floor.
-        frame["activity"] = np.where(frame["fitness"] <= -1.99, "inactive", "active")
-    else:
-        frame = pd.read_csv(args.tem1_table)
-        frame = frame[frame["Temperature"] == 35].copy()
+def load_dataset(args, wildtype, combined_sequence):
+    frame = pd.read_csv(args.assay_table)
+    frame = frame[frame["Temperature"] == args.temperature].copy()
 
-    position_offset, source_matches = infer_position_offset(frame, protein, wildtype)
-    print(f"{protein}: inferred library-to-FASTA position offset {position_offset:+d} ({source_matches:,} source-AA matches)")
+    position_offset, source_matches = infer_position_offset(frame, wildtype)
+    print(
+        f"TEM1: inferred library-to-FASTA position offset {position_offset:+d} "
+        f"({source_matches:,} source-AA matches)"
+    )
 
     rows = []
     skipped = 0
     for record in frame.itertuples(index=False):
-        genotype = getattr(record, "genotype")
-        mutations = parse_variant(genotype, protein)
+        genotype = record.genotype
+        mutations = parse_variant(genotype)
         if mutations is not None:
-            mutations = [(source, position + position_offset, target) for source, position, target in mutations]
+            mutations = [
+                (source, position + position_offset, target)
+                for source, position, target in mutations
+            ]
         sequence = None if mutations is None else apply_mutations(wildtype, combined_sequence, mutations)
         if sequence is None:
             skipped += 1
             continue
-        row = {"genotype": genotype, "sequence": sequence, "mutation_count": len(mutations)}
-        if protein == "eyfp":
-            row["adj_melting_temperature"] = float(getattr(record, "target"))
-            row["fitness"] = float(getattr(record, "fitness"))
-            row["activity"] = getattr(record, "activity")
-        else:
-            row["activity"] = "active" if getattr(record, "Sample") == "Active" else "inactive"
-            for target in ("log10Km_median", "log10Vmax_median", "log10Cata"):
-                value = getattr(record, target)
-                if pd.notna(value):
-                    row[target] = float(value)
+        row = {
+            "genotype": genotype,
+            "sequence": sequence,
+            "mutation_count": len(mutations),
+            "activity": "active" if record.Sample == "Active" else "inactive",
+        }
+        for target in ("log10Km_median", "log10Vmax_median", "log10Cata"):
+            value = getattr(record, target)
+            if pd.notna(value):
+                row[target] = float(value)
         rows.append(row)
     result = pd.DataFrame(rows)
-    print(f"{protein}: retained {len(result):,} variants; skipped {skipped:,} invalid/non-substitution rows")
+    print(f"TEM1: retained {len(result):,} variants; skipped {skipped:,} invalid/non-substitution rows")
     return result
 
 
 def extract_embeddings(frame, model_path, cache_path, batch_size):
+    cache_path = Path(cache_path)
     if cache_path.exists():
         data = np.load(cache_path, allow_pickle=True)
         cached_genotypes = data["genotypes"].tolist()
@@ -203,7 +188,10 @@ def activity_split_indices(frame, seed, inactive_fraction):
     active_count = int(round(inactive_count * (1 - inactive_fraction) / inactive_fraction))
     active_count = min(active_count, len(active))
     chosen = np.concatenate(
-        [rng.choice(active, active_count, replace=False), rng.choice(inactive, inactive_count, replace=False)]
+        [
+            rng.choice(active, active_count, replace=False),
+            rng.choice(inactive, inactive_count, replace=False),
+        ]
     )
     labels = frame.loc[chosen, "activity"].to_numpy()
     train_index, heldout_index = train_test_split(
@@ -228,17 +216,25 @@ def subsample_training_indices(frame, train_index, size, inactive_fraction, seed
     inactive = train_index[frame.loc[train_index, "activity"].to_numpy() == "inactive"]
     if active_count > len(active) or inactive_count > len(inactive):
         raise ValueError("Requested train-size class composition is not available")
-    return np.concatenate([rng.choice(active, active_count, replace=False), rng.choice(inactive, inactive_count, replace=False)])
+    return np.concatenate(
+        [
+            rng.choice(active, active_count, replace=False),
+            rng.choice(inactive, inactive_count, replace=False),
+        ]
+    )
 
 
 def fit_and_evaluate(features, frame, target, seed, inactive_fraction, train_size=None):
     train_index, valid_index, test_index = activity_split_indices(frame, seed, inactive_fraction)
     full_train_size = len(train_index)
     if train_size is not None:
-        train_index = subsample_training_indices(frame, train_index, train_size, inactive_fraction, seed)
+        train_index = subsample_training_indices(
+            frame, train_index, train_size, inactive_fraction, seed
+        )
     y = frame[target].to_numpy(dtype=np.float32)
     model = make_pipeline(
-        StandardScaler(), RidgeCV(alphas=np.logspace(-3, 4, 15), cv=5, scoring="neg_root_mean_squared_error")
+        StandardScaler(),
+        RidgeCV(alphas=np.logspace(-3, 4, 15), cv=5, scoring="neg_root_mean_squared_error"),
     )
     model.fit(features[train_index], y[train_index])
     predictions = model.predict(features)
@@ -253,7 +249,11 @@ def fit_and_evaluate(features, frame, target, seed, inactive_fraction, train_siz
             "inactive_fraction_target": inactive_fraction,
             "activity_counts": {
                 split: frame.loc[index, "activity"].value_counts().sort_index().to_dict()
-                for split, index in (("train", train_index), ("validation", valid_index), ("test", test_index))
+                for split, index in (
+                    ("train", train_index),
+                    ("validation", valid_index),
+                    ("test", test_index),
+                )
             },
         },
         "best_alpha": float(model[-1].alpha_),
@@ -269,24 +269,36 @@ def fit_and_evaluate(features, frame, target, seed, inactive_fraction, train_siz
     for activity in ("active", "inactive"):
         group = test_index[frame.loc[test_index, "activity"].to_numpy() == activity]
         report["test_by_activity"][activity] = metrics(y[group], predictions[group])
-    return report, pd.DataFrame({"genotype": frame.loc[test_index, "genotype"], "target": y[test_index], "prediction": predictions[test_index], "mutation_count": frame.loc[test_index, "mutation_count"], "activity": frame.loc[test_index, "activity"]})
+    return report, pd.DataFrame(
+        {
+            "genotype": frame.loc[test_index, "genotype"],
+            "target": y[test_index],
+            "prediction": predictions[test_index],
+            "mutation_count": frame.loc[test_index, "mutation_count"],
+            "activity": frame.loc[test_index, "activity"],
+        }
+    )
 
 
-def run_protein(args, protein, fasta, cif, targets):
+def run_protein(args, fasta, cif, targets):
     wildtype = read_fasta(fasta)
     structure_data = get_struc_seq(args.foldseek, cif, ["A"], plddt_mask=True)
     structure_sequence, _, combined_sequence = structure_data["A"]
     if structure_sequence != wildtype:
-        raise ValueError(f"{protein}: CIF chain A sequence does not match its FASTA")
-    frame = load_dataset(args, protein, wildtype, combined_sequence)
-    cache = Path(args.output_dir) / f"{protein}_saprot650m_embeddings.npz"
+        raise ValueError("CIF chain A sequence does not match its FASTA")
+    frame = load_dataset(args, wildtype, combined_sequence)
+    cache = Path(args.output_dir) / "tem1_saprot650m_embeddings.npz"
     features = extract_embeddings(frame, args.model_path, cache, args.batch_size)
     for target in targets:
         usable = frame[target].notna().to_numpy()
         report, predictions = fit_and_evaluate(
-            features[usable], frame.loc[usable].reset_index(drop=True), target, args.seed, args.inactive_fraction
+            features[usable],
+            frame.loc[usable].reset_index(drop=True),
+            target,
+            args.seed,
+            args.inactive_fraction,
         )
-        prefix = Path(args.output_dir) / f"{protein}_{target}"
+        prefix = Path(args.output_dir) / f"tem1_{target}"
         prefix.parent.mkdir(parents=True, exist_ok=True)
         prefix.with_suffix(".json").write_text(json.dumps(report, indent=2) + "\n")
         predictions.to_csv(prefix.parent / f"{prefix.name}_test_predictions.csv", index=False)
@@ -294,7 +306,7 @@ def run_protein(args, protein, fasta, cif, targets):
     return frame, features
 
 
-def run_learning_curves(args, protein, frame, features, targets):
+def run_learning_curves(args, frame, features, targets):
     """Fit every target at fixed training sizes on one common 80/20 split."""
     output_dir = Path(args.output_dir)
     for target in targets:
@@ -305,22 +317,22 @@ def run_learning_curves(args, protein, frame, features, targets):
             )
             reports[str(size)] = report
             if size == max(args.fitness_train_sizes):
-                predictions.to_csv(output_dir / f"{protein}_{target}_{size}_test_predictions.csv", index=False)
-            print(f"{protein} {target} train_size={size}: {json.dumps(report['test'])}")
-        output = output_dir / f"{protein}_{target}_learning_curve.json"
+                predictions.to_csv(
+                    output_dir / f"tem1_{target}_{size}_test_predictions.csv", index=False
+                )
+            print(f"TEM1 {target} train_size={size}: {json.dumps(report['test'])}")
+        output = output_dir / f"tem1_{target}_learning_curve.json"
         output.write_text(json.dumps({"target": target, "train_sizes": reports}, indent=2) + "\n")
 
 
 def get_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model-path", default="weights/PLMs/SaProt_650M_AF2")
+    parser.add_argument("--model-path", default=str(SAPROT_MODEL_DIR))
     parser.add_argument("--foldseek", default=str(FOLDSEEK_BIN))
-    parser.add_argument("--eyfp-table", default="/home/admin1/github/PLM/test_data/EYFP_TMP/YFP_fitness_Tm.tsv")
-    parser.add_argument("--eyfp-fasta", default="/home/admin1/github/PLM/test_data/EYFP_TMP/WT-EYFP.fasta")
-    parser.add_argument("--eyfp-cif", default="/home/admin1/github/PLM/test_data/EYFP_TMP/wt-eyfp_model.cif")
-    parser.add_argument("--tem1-table", default="/home/admin1/github/PLM/test_data/temperature_TEM1_v2/KV_g_filtered_30_delete2p_forAI.csv")
-    parser.add_argument("--tem1-fasta", default="/home/admin1/github/PLM/test_data/temperature_TEM1_v2/TEM1_WT.fasta")
-    parser.add_argument("--tem1-cif", default="/home/admin1/github/PLM/test_data/temperature_TEM1_v2/tem1_wt_model.cif")
+    parser.add_argument("--assay-table", default=str(TEM1_RAW_CSV))
+    parser.add_argument("--fasta", default=str(TEM1_TEMPERATURE_DIR / "TEM1_WT.fasta"))
+    parser.add_argument("--cif", default=str(TEM1_TEMPERATURE_DIR / "tem1_wt_model.cif"))
+    parser.add_argument("--temperature", type=float, default=35.0)
     parser.add_argument("--output-dir", default="output/saprot_temperature_benchmark")
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--seed", type=int, default=20260714)
@@ -331,15 +343,6 @@ def get_args():
 
 if __name__ == "__main__":
     arguments = get_args()
-    eyfp_frame, eyfp_features = run_protein(
-        arguments, "eyfp", arguments.eyfp_fasta, arguments.eyfp_cif, ["adj_melting_temperature"]
-    )
-    run_learning_curves(arguments, "eyfp", eyfp_frame, eyfp_features, ["adj_melting_temperature", "fitness"])
-    tem1_frame, tem1_features = run_protein(
-        arguments, "tem1", arguments.tem1_fasta, arguments.tem1_cif,
-        ["log10Km_median", "log10Vmax_median", "log10Cata"],
-    )
-    run_learning_curves(
-        arguments, "tem1", tem1_frame, tem1_features,
-        ["log10Km_median", "log10Vmax_median", "log10Cata"],
-    )
+    targets = ["log10Km_median", "log10Vmax_median", "log10Cata"]
+    tem1_frame, tem1_features = run_protein(arguments, arguments.fasta, arguments.cif, targets)
+    run_learning_curves(arguments, tem1_frame, tem1_features, targets)
