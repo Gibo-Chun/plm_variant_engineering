@@ -25,8 +25,8 @@ from sklearn.preprocessing import StandardScaler
 
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-from paths import CONDITIONED_ROOT  # noqa: E402
+sys.path.insert(0, str(ROOT))
+from scripts.paths import CONDITIONED_ROOT  # noqa: E402
 
 MINI = ROOT / "data" / "mini_tem1_temperature"
 MODEL_DIR = ROOT / "models" / "mini_tem1_temperature"

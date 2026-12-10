@@ -18,8 +18,8 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-from paths import TEM1_RAW_CSV, TEM1_TEMPERATURE_DIR  # noqa: E402
+sys.path.insert(0, str(ROOT))
+from scripts.paths import TEM1_RAW_CSV, TEM1_TEMPERATURE_DIR  # noqa: E402
 
 OUT = ROOT / "data" / "mini_tem1_temperature"
 SOURCE = TEM1_RAW_CSV

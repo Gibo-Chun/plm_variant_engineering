@@ -9,8 +9,9 @@ pretrained embedding model changes to DPLM-2 650M.
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from paths import (
+from scripts.paths import (
     REPO_ROOT,
     SCRIPTS_ROOT,
     OUTPUT_ROOT,

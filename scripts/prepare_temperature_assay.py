@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from paths import (
+from scripts.paths import (
     TEM1_RAW_CSV,
     TEM1_TEMPERATURE_DIR,
     TEM1_LONG_CSV,

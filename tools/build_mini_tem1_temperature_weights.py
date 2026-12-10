@@ -23,7 +23,7 @@ SCRIPTS = ROOT / "scripts"
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(SCRIPTS))
 
-from paths import (  # noqa: E402
+from scripts.paths import (  # noqa: E402
     DPLM_STRUCTURES_DIR,
     ESMC600_SNAPSHOT,
     FOLDSEEK_BIN,
